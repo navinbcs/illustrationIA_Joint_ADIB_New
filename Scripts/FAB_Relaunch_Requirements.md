@@ -151,7 +151,8 @@ New FAB distributor shall support the following plan codes:
 | FR-03, FR-10, FR-11, FR-14 | TC-07, TC-08, TC-09, TC-10 |
 | FR-04, DR-04 | TC-11 |
 | FR-05, DR-03 | TC-12 |
-| FR-12, FR-13 (IPS2-S) | *To be added – Single Premium Secure cases* |
+| FR-12, FR-13 (IPS2-S) | TC-15 |
+| FR-07, FR-08 (IP2) | TC-06 (verify IP2 on report) |
 | FR-15, FR-16 | TC-01 |
 | NFR-01 | TC-13, TC-14 |
 
@@ -165,9 +166,9 @@ Test case files:
 
 | # | Item | Assumption / decision needed |
 |---|---|---|
-| 1 | **IPS2-S for FAB** | Required per plan-code list. Current portal code removed Single frequency for FAB — must be re-enabled for FR-12 / FR-13 / AC-05. |
-| 2 | **IP2 on PDF** | Confirm Idikhar Plus report must print plan code **IP2** (internal calc code remains `SP+`). |
-| 3 | **Hemaya variants** | Confirm all of HEM3, HEM3-S, HEM3-JR, HEM4 are allowed for FAB, or only a subset. |
+| 1 | **IPS2-S for FAB** | **Resolved** — Single frequency enabled for FAB; SA fixed; contribution term = 1; report uses IPS2-S. |
+| 2 | **IP2 on PDF** | **Resolved** — Idikhar Plus report `Percent` parameter set to **IP2**. |
+| 3 | **Hemaya variants** | Assumed all of HEM3, HEM3-S, HEM3-JR, HEM4 allowed once Hemaya Plus granted. |
 | 4 | **WP2 vs WP2+** | Assumed existing age-based report split; no separate product master rows. |
 | 5 | Target DB | App config points to **IllustrationUAT**; entitlements must be applied on the DB the portal actually uses. |
 
@@ -181,11 +182,11 @@ Test case files:
 | Lifelong Superior (LS2) seed + grant | Done (script applied on target DB) |
 | Idikhar Plus PPT = term (FAB) | Done in code |
 | Idikhar Secure PPT = term + fixed SA (FAB) | Done in code |
-| IPS2-S (Single) + fixed SA for FAB | **Remaining** |
-| Wealth Plus DB grant (WP2 / WP2+) | **Remaining / confirm** |
-| Hemaya Plus DB grant (HEM*) | **Remaining / confirm** |
-| IP2 report plan code | **Remaining / confirm** |
-| UAT execution & sign-off | **Remaining** |
+| IPS2-S (Single) + fixed SA for FAB | **Done in code** (Single re-enabled; cterm=1; SA fixed) |
+| Idikhar Plus report plan code **IP2** | **Done in code** (`Percent=IP2`) |
+| Wealth Plus DB grant (WP2 / WP2+) | **Run** `Scripts/FAB_Grant_Wealth_Hemaya.sql` |
+| Hemaya Plus DB grant (HEM*) | **Run** `Scripts/FAB_Grant_Wealth_Hemaya.sql` |
+| UAT execution & sign-off | **Remaining** (TC-01–15) |
 
 ---
 

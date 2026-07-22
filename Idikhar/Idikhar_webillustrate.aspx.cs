@@ -1737,7 +1737,8 @@ return;
                 parameters[10] = new ReportParameter("Validity", str_validdate.ToString("dd-MMM-yyyy", CultureInfo.InvariantCulture));
                 parameters[11] = new ReportParameter("Load", strLoad);
                 parameters[12] = new ReportParameter("PlanYear20", "x");
-                parameters[13] = new ReportParameter("Percent", "x");
+                // FAB / product marketing plan code for Idikhar Plus
+                parameters[13] = new ReportParameter("Percent", "IP2");
                 parameters[14] = new ReportParameter("PlanYear20AR", "x");
                 parameters[15] = new ReportParameter("option", option);
                 parameters[16] = new ReportParameter("totalDonation", totalD);

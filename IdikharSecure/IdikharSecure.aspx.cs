@@ -51,7 +51,8 @@ public partial class IdikharSecure : System.Web.UI.Page
     }
 
     /// <summary>
-    /// FAB rule: plan term must equal premium payment (contribution) term.
+    /// FAB IPS2: plan term = premium payment term.
+    /// FAB IPS2-S (Single): contribution term = 1; SA still fixed separately.
     /// </summary>
     private void BindContributionTermOptions()
     {
@@ -63,7 +64,15 @@ public partial class IdikharSecure : System.Web.UI.Page
 
         if (IsFabBank())
         {
-            txtcontributionTerm.Items.Add(prem_no.Text);
+            // Single premium (IPS2-S): contribution term is 1
+            if (l_frequency.SelectedValue == "0")
+            {
+                txtcontributionTerm.Items.Add("1");
+            }
+            else
+            {
+                txtcontributionTerm.Items.Add(prem_no.Text);
+            }
             txtcontributionTerm.Enabled = false;
             return;
         }
@@ -85,6 +94,15 @@ public partial class IdikharSecure : System.Web.UI.Page
         catch
         {
         }
+    }
+
+    private int GetFabContributionTermValue()
+    {
+        if (l_frequency.SelectedValue == "0")
+        {
+            return 1;
+        }
+        return Convert.ToInt32(prem_no.Text);
     }
 
     /// <summary>
@@ -332,11 +350,13 @@ public partial class IdikharSecure : System.Web.UI.Page
                     }
                     if (Session["disb_uid"].ToString().ToUpper() == "FAB")
                     {
+                        // Include Single for IPS2-S (fixed SA still enforced)
                         l_frequency.Items.Clear();
                         l_frequency.Items.Add(new ListItem("Yearly", "1"));
                         l_frequency.Items.Add(new ListItem("Half Yearly", "2"));
                         l_frequency.Items.Add(new ListItem("Quarterly", "4"));
                         l_frequency.Items.Add(new ListItem("Monthly", "12"));
+                        l_frequency.Items.Add(new ListItem("Single", "0"));
                     }
 
 
@@ -1373,11 +1393,9 @@ public partial class IdikharSecure : System.Web.UI.Page
             cb_hdb.Checked = false;
             cb_ptd.Checked = false;
 
-            if (IsFabBank())
-            {
-                BindContributionTermOptions();
-            }
-            else
+            // Single premium: contribution term = 1 (IPS2-S); FAB also uses helper
+            BindContributionTermOptions();
+            if (!IsFabBank())
             {
                 txtcontributionTerm.Items.Clear();
                 txtcontributionTerm.Items.Add("1");
@@ -2252,11 +2270,11 @@ sa.Text = "1,362";
     {
         try
         {
-            // FAB relaunch rules: lock SA and keep PPT = plan term before any save/calc
+            // FAB relaunch rules: lock SA; IPS2 PPT=term / IPS2-S cterm=1
             ApplyFabFixedSumCover();
             try
             {
-                if (IsFabBank() && Convert.ToInt32(l_frequency.SelectedValue) != 0)
+                if (IsFabBank())
                 {
                     BindContributionTermOptions();
                 }
@@ -2557,14 +2575,14 @@ catch
                     myconnection_4.Open();
                     prod_sqry_4 = "";
 
-                    // FAB: force contribution term = plan term and fixed sum cover
+                    // FAB: fixed SA; IPS2 cterm=plan term; IPS2-S cterm=1
                     if (IsFabBank())
                     {
                         ApplyFabFixedSumCover();
                         BindContributionTermOptions();
                         sa_val = Convert.ToInt32(sa.Text.Replace(",", string.Empty));
                     }
-                    int ctermValue = IsFabBank() ? Convert.ToInt32(prem_no.Text) : Convert.ToInt32(txtcontributionTerm.Text);
+                    int ctermValue = IsFabBank() ? GetFabContributionTermValue() : Convert.ToInt32(txtcontributionTerm.Text);
 
                     prod_sqry_4 = "update hyat set disb_uid='" + Session["disb_uid"] + "',BirthCountry='" + DropBirth.Text + "', lockdata= 1 , Nationality='" + DropNationality.Text + "',Holder_Name='" + txt_name.Text.Trim().Replace("'", "") + "',bdate='" + sdate.ToString("MM/dd/yyyy") + "'," + " age=" + age + ",Gender=" + gender + ",plan_code='" + plancode + "',Frequency=" + frequency + ",Grw=" + grw + ",term=" + Session["term"] + ", plan_id=" + ddl_plan_type.SelectedValue + "," + " smoker=" + smoker + ",sa=" + sa_val + ",Growth=" + Growth + ",v_ad_sa=" + v_ad_sa + ",v_fib_cont=" + v_fib_cont + ",v_adb_sa=" + v_adb_sa + ",v_ptd_sa=" + v_ptd_sa + ",v_hcb_sa=" + v_hcb_sa + "," + " v_ci_sa=" + v_ci_sa + ",V_Currency='" + currency + "',v_fib_trm=" + v_fib_trm + ",woc_e=" + woc_e + ",fib=" + fib + ",ci=" + ci + ",ptd=" + ptd + ",hcb=" + Hcb + ",adb=" + adb + ",ad=" + ad + "," + " contri=" + Convert.ToDouble(txtcontribution.Text) + ",myMaxPrem=0,myMinPrem=0,username='" + Session["UEmail"].ToString() + "',MobileNo='" + txtmobile.Text.ToString().Replace("'", "") + "',Cterm="+ ctermValue +"  where ill_id=" + Convert.ToInt32(lblplanid.Text) + "";
 
