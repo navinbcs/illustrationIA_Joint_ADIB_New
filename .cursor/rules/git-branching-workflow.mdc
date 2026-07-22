@@ -1,0 +1,28 @@
+---
+description: Git branching workflow — feature branches merge into dev
+alwaysApply: true
+---
+
+# Git branching workflow
+
+## Branches
+- `main` — stable / production-ready only
+- `dev` — integration branch for all development work
+- Feature branches — one branch per task, cut from `dev`
+
+## For every task
+1. Start from latest `dev`: `git checkout dev && git pull origin dev`
+2. Create a task branch: `git checkout -b feature/<short-task-name>` (or `fix/`, `chore/`)
+3. Implement and commit on the feature branch only
+4. Push the feature branch: `git push -u origin HEAD`
+5. Merge into `dev` (PR preferred, or local merge then push `dev`)
+6. Do **not** commit directly on `main` or `dev` unless the user explicitly asks
+
+## Naming examples
+- `feature/fab-wealth-hemaya-grants`
+- `feature/fab-ips2-single-premium`
+- `fix/idikhar-ppt-lock`
+
+## Do not
+- Push unfinished task work straight to `main`
+- Mix unrelated tasks on one feature branch
