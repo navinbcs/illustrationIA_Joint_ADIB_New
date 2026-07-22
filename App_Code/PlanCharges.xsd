@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="PlanCharges" targetNamespace="http://tempuri.org/PlanCharges.xsd" xmlns:mstns="http://tempuri.org/PlanCharges.xsd" xmlns="http://tempuri.org/PlanCharges.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="PlanCharges" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="PlanCharges" msprop:Generator_UserDSName="PlanCharges">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="PlanCharges" msprop:Generator_TableClassName="PlanChargesDataTable" msprop:Generator_TableVarName="tablePlanCharges" msprop:Generator_TablePropName="_PlanCharges" msprop:Generator_RowDeletingName="PlanChargesRowDeleting" msprop:Generator_RowChangingName="PlanChargesRowChanging" msprop:Generator_RowEvHandlerName="PlanChargesRowChangeEventHandler" msprop:Generator_RowDeletedName="PlanChargesRowDeleted" msprop:Generator_UserTableName="PlanCharges" msprop:Generator_RowChangedName="PlanChargesRowChanged" msprop:Generator_RowEvArgName="PlanChargesRowChangeEvent" msprop:Generator_RowClassName="PlanChargesRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Year" msprop:Generator_ColumnVarNameInTable="columnYear" msprop:Generator_ColumnPropNameInRow="Year" msprop:Generator_ColumnPropNameInTable="YearColumn" msprop:Generator_UserColumnName="Year" type="xs:string" minOccurs="0" />
+              <xs:element name="ContributionPaid" msprop:Generator_ColumnVarNameInTable="columnContributionPaid" msprop:Generator_ColumnPropNameInRow="ContributionPaid" msprop:Generator_ColumnPropNameInTable="ContributionPaidColumn" msprop:Generator_UserColumnName="ContributionPaid" type="xs:string" minOccurs="0" />
+              <xs:element name="FundValue" msprop:Generator_ColumnVarNameInTable="columnFundValue" msprop:Generator_ColumnPropNameInRow="FundValue" msprop:Generator_ColumnPropNameInTable="FundValueColumn" msprop:Generator_UserColumnName="FundValue" type="xs:string" minOccurs="0" />
+              <xs:element name="Invest" msprop:Generator_ColumnVarNameInTable="columnInvest" msprop:Generator_ColumnPropNameInRow="Invest" msprop:Generator_ColumnPropNameInTable="InvestColumn" msprop:Generator_UserColumnName="Invest" type="xs:string" minOccurs="0" />
+              <xs:element name="NetCharges" msprop:Generator_ColumnVarNameInTable="columnNetCharges" msprop:Generator_ColumnPropNameInRow="NetCharges" msprop:Generator_ColumnPropNameInTable="NetChargesColumn" msprop:Generator_UserColumnName="NetCharges" type="xs:string" minOccurs="0" />
+              <xs:element name="NetCharge" msprop:Generator_ColumnVarNameInTable="columnNetCharge" msprop:Generator_ColumnPropNameInRow="NetCharge" msprop:Generator_ColumnPropNameInTable="NetChargeColumn" msprop:Generator_UserColumnName="NetCharge" type="xs:string" minOccurs="0" />
+              <xs:element name="Contribution" msprop:Generator_ColumnVarNameInTable="columnContribution" msprop:Generator_ColumnPropNameInRow="Contribution" msprop:Generator_ColumnPropNameInTable="ContributionColumn" msprop:Generator_UserColumnName="Contribution" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalCharges" msprop:Generator_ColumnVarNameInTable="columnTotalCharges" msprop:Generator_ColumnPropNameInRow="TotalCharges" msprop:Generator_ColumnPropNameInTable="TotalChargesColumn" msprop:Generator_UserColumnName="TotalCharges" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dstBaityJnGrowthRate" targetNamespace="http://tempuri.org/dstBaityJnGrowthRate.xsd" xmlns:mstns="http://tempuri.org/dstBaityJnGrowthRate.xsd" xmlns="http://tempuri.org/dstBaityJnGrowthRate.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dstBaityJnGrowthRate" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dstBaityJnGrowthRate" msprop:Generator_UserDSName="dstBaityJnGrowthRate">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="GrthRate" msprop:Generator_TableClassName="GrthRateDataTable" msprop:Generator_TableVarName="tableGrthRate" msprop:Generator_TablePropName="GrthRate" msprop:Generator_RowDeletingName="GrthRateRowDeleting" msprop:Generator_RowChangingName="GrthRateRowChanging" msprop:Generator_RowEvHandlerName="GrthRateRowChangeEventHandler" msprop:Generator_RowDeletedName="GrthRateRowDeleted" msprop:Generator_UserTableName="GrthRate" msprop:Generator_RowChangedName="GrthRateRowChanged" msprop:Generator_RowEvArgName="GrthRateRowChangeEvent" msprop:Generator_RowClassName="GrthRateRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Duration" msprop:Generator_ColumnVarNameInTable="columnDuration" msprop:Generator_ColumnPropNameInRow="Duration" msprop:Generator_ColumnPropNameInTable="DurationColumn" msprop:Generator_UserColumnName="Duration" type="xs:string" minOccurs="0" />
+              <xs:element name="SumAssured" msprop:Generator_ColumnVarNameInTable="columnSumAssured" msprop:Generator_ColumnPropNameInRow="SumAssured" msprop:Generator_ColumnPropNameInTable="SumAssuredColumn" msprop:Generator_UserColumnName="SumAssured" type="xs:string" minOccurs="0" />
+              <xs:element name="CI" msprop:Generator_ColumnVarNameInTable="columnCI" msprop:Generator_ColumnPropNameInRow="CI" msprop:Generator_ColumnPropNameInTable="CIColumn" msprop:Generator_UserColumnName="CI" type="xs:string" minOccurs="0" />
+              <xs:element name="ptd" msprop:Generator_ColumnVarNameInTable="columnptd" msprop:Generator_ColumnPropNameInRow="ptd" msprop:Generator_ColumnPropNameInTable="ptdColumn" msprop:Generator_UserColumnName="ptd" type="xs:string" minOccurs="0" />
+              <xs:element name="rate" msprop:Generator_ColumnVarNameInTable="columnrate" msprop:Generator_ColumnPropNameInRow="rate" msprop:Generator_ColumnPropNameInTable="rateColumn" msprop:Generator_UserColumnName="rate" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

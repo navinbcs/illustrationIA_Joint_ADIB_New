@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="IdSecureContribution" targetNamespace="http://tempuri.org/IdSecureContribution.xsd" xmlns:mstns="http://tempuri.org/IdSecureContribution.xsd" xmlns="http://tempuri.org/IdSecureContribution.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="IdSecureContribution" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="IdSecureContribution" msprop:Generator_DataSetName="IdSecureContribution">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="IdSecureContribution" msprop:Generator_TableClassName="IdSecureContributionDataTable" msprop:Generator_TableVarName="tableIdSecureContribution" msprop:Generator_TablePropName="_IdSecureContribution" msprop:Generator_RowDeletingName="IdSecureContributionRowDeleting" msprop:Generator_RowChangingName="IdSecureContributionRowChanging" msprop:Generator_RowEvHandlerName="IdSecureContributionRowChangeEventHandler" msprop:Generator_RowDeletedName="IdSecureContributionRowDeleted" msprop:Generator_UserTableName="IdSecureContribution" msprop:Generator_RowChangedName="IdSecureContributionRowChanged" msprop:Generator_RowEvArgName="IdSecureContributionRowChangeEvent" msprop:Generator_RowClassName="IdSecureContributionRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Currency" msprop:Generator_ColumnVarNameInTable="columnCurrency" msprop:Generator_ColumnPropNameInRow="Currency" msprop:Generator_ColumnPropNameInTable="CurrencyColumn" msprop:Generator_UserColumnName="Currency" type="xs:string" minOccurs="0" />
+              <xs:element name="Frequency" msprop:Generator_ColumnVarNameInTable="columnFrequency" msprop:Generator_ColumnPropNameInRow="Frequency" msprop:Generator_ColumnPropNameInTable="FrequencyColumn" msprop:Generator_UserColumnName="Frequency" type="xs:string" minOccurs="0" />
+              <xs:element name="ModalContribution" msprop:Generator_ColumnVarNameInTable="columnModalContribution" msprop:Generator_ColumnPropNameInRow="ModalContribution" msprop:Generator_ColumnPropNameInTable="ModalContributionColumn" msprop:Generator_UserColumnName="ModalContribution" type="xs:string" minOccurs="0" />
+              <xs:element name="AnnualContribution" msprop:Generator_ColumnVarNameInTable="columnAnnualContribution" msprop:Generator_ColumnPropNameInRow="AnnualContribution" msprop:Generator_ColumnPropNameInTable="AnnualContributionColumn" msprop:Generator_UserColumnName="AnnualContribution" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalContribution" msprop:Generator_ColumnVarNameInTable="columnTotalContribution" msprop:Generator_ColumnPropNameInRow="TotalContribution" msprop:Generator_ColumnPropNameInTable="TotalContributionColumn" msprop:Generator_UserColumnName="TotalContribution" type="xs:string" minOccurs="0" />
+              <xs:element name="ContributionTerm" msprop:Generator_ColumnVarNameInTable="columnContributionTerm" msprop:Generator_ColumnPropNameInRow="ContributionTerm" msprop:Generator_ColumnPropNameInTable="ContributionTermColumn" msprop:Generator_UserColumnName="ContributionTerm" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanTerm" msprop:Generator_ColumnVarNameInTable="columnPlanTerm" msprop:Generator_ColumnPropNameInRow="PlanTerm" msprop:Generator_ColumnPropNameInTable="PlanTermColumn" msprop:Generator_UserColumnName="PlanTerm" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

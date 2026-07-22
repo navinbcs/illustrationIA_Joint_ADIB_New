@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dstIdikharSCBPlanYr" targetNamespace="http://tempuri.org/dstIdikharSCBPlanYr.xsd" xmlns:mstns="http://tempuri.org/dstIdikharSCBPlanYr.xsd" xmlns="http://tempuri.org/dstIdikharSCBPlanYr.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dstIdikharSCBPlanYr" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dstIdikharSCBPlanYr" msprop:Generator_UserDSName="dstIdikharSCBPlanYr">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Plan_x0020_Year" msprop:Generator_TableClassName="Plan_YearDataTable" msprop:Generator_TableVarName="tablePlan_Year" msprop:Generator_TablePropName="Plan_Year" msprop:Generator_RowDeletingName="Plan_YearRowDeleting" msprop:Generator_RowChangingName="Plan_YearRowChanging" msprop:Generator_RowEvHandlerName="Plan_YearRowChangeEventHandler" msprop:Generator_RowDeletedName="Plan_YearRowDeleted" msprop:Generator_UserTableName="Plan Year" msprop:Generator_RowChangedName="Plan_YearRowChanged" msprop:Generator_RowEvArgName="Plan_YearRowChangeEvent" msprop:Generator_RowClassName="Plan_YearRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Year1" msprop:Generator_ColumnVarNameInTable="columnYear1" msprop:Generator_ColumnPropNameInRow="Year1" msprop:Generator_ColumnPropNameInTable="Year1Column" msprop:Generator_UserColumnName="Year1" type="xs:string" minOccurs="0" />
+              <xs:element name="Year2" msprop:Generator_ColumnVarNameInTable="columnYear2" msprop:Generator_ColumnPropNameInRow="Year2" msprop:Generator_ColumnPropNameInTable="Year2Column" msprop:Generator_UserColumnName="Year2" type="xs:string" minOccurs="0" />
+              <xs:element name="Year3" msprop:Generator_ColumnVarNameInTable="columnYear3" msprop:Generator_ColumnPropNameInRow="Year3" msprop:Generator_ColumnPropNameInTable="Year3Column" msprop:Generator_UserColumnName="Year3" type="xs:string" minOccurs="0" />
+              <xs:element name="Year4" msprop:Generator_ColumnVarNameInTable="columnYear4" msprop:Generator_ColumnPropNameInRow="Year4" msprop:Generator_ColumnPropNameInTable="Year4Column" msprop:Generator_UserColumnName="Year4" type="xs:string" minOccurs="0" />
+              <xs:element name="Year5" msprop:Generator_ColumnVarNameInTable="columnYear5" msprop:Generator_ColumnPropNameInRow="Year5" msprop:Generator_ColumnPropNameInTable="Year5Column" msprop:Generator_UserColumnName="Year5" type="xs:string" minOccurs="0" />
+              <xs:element name="Year6" msprop:Generator_ColumnVarNameInTable="columnYear6" msprop:Generator_ColumnPropNameInRow="Year6" msprop:Generator_ColumnPropNameInTable="Year6Column" msprop:Generator_UserColumnName="Year6" type="xs:string" minOccurs="0" />
+              <xs:element name="Year7" msprop:Generator_ColumnVarNameInTable="columnYear7" msprop:Generator_ColumnPropNameInRow="Year7" msprop:Generator_ColumnPropNameInTable="Year7Column" msprop:Generator_UserColumnName="Year7" type="xs:string" minOccurs="0" />
+              <xs:element name="Year8" msprop:Generator_ColumnVarNameInTable="columnYear8" msprop:Generator_ColumnPropNameInRow="Year8" msprop:Generator_ColumnPropNameInTable="Year8Column" msprop:Generator_UserColumnName="Year8" type="xs:string" minOccurs="0" />
+              <xs:element name="Year9" msprop:Generator_ColumnVarNameInTable="columnYear9" msprop:Generator_ColumnPropNameInRow="Year9" msprop:Generator_ColumnPropNameInTable="Year9Column" msprop:Generator_UserColumnName="Year9" type="xs:string" minOccurs="0" />
+              <xs:element name="Year10" msprop:Generator_ColumnVarNameInTable="columnYear10" msprop:Generator_ColumnPropNameInRow="Year10" msprop:Generator_ColumnPropNameInTable="Year10Column" msprop:Generator_UserColumnName="Year10" type="xs:string" minOccurs="0" />
+              <xs:element name="Year11" msprop:Generator_ColumnVarNameInTable="columnYear11" msprop:Generator_ColumnPropNameInRow="Year11" msprop:Generator_ColumnPropNameInTable="Year11Column" msprop:Generator_UserColumnName="Year11" type="xs:string" minOccurs="0" />
+              <xs:element name="Year12" msprop:Generator_ColumnVarNameInTable="columnYear12" msprop:Generator_ColumnPropNameInRow="Year12" msprop:Generator_ColumnPropNameInTable="Year12Column" msprop:Generator_UserColumnName="Year12" type="xs:string" minOccurs="0" />
+              <xs:element name="Year13" msprop:Generator_ColumnVarNameInTable="columnYear13" msprop:Generator_ColumnPropNameInRow="Year13" msprop:Generator_ColumnPropNameInTable="Year13Column" msprop:Generator_UserColumnName="Year13" type="xs:string" minOccurs="0" />
+              <xs:element name="Year14" msprop:Generator_ColumnVarNameInTable="columnYear14" msprop:Generator_ColumnPropNameInRow="Year14" msprop:Generator_ColumnPropNameInTable="Year14Column" msprop:Generator_UserColumnName="Year14" type="xs:string" minOccurs="0" />
+              <xs:element name="Year15" msprop:Generator_ColumnVarNameInTable="columnYear15" msprop:Generator_ColumnPropNameInRow="Year15" msprop:Generator_ColumnPropNameInTable="Year15Column" msprop:Generator_UserColumnName="Year15" type="xs:string" minOccurs="0" />
+              <xs:element name="Year16" msprop:Generator_ColumnVarNameInTable="columnYear16" msprop:Generator_ColumnPropNameInRow="Year16" msprop:Generator_ColumnPropNameInTable="Year16Column" msprop:Generator_UserColumnName="Year16" type="xs:string" minOccurs="0" />
+              <xs:element name="Year17" msprop:Generator_ColumnVarNameInTable="columnYear17" msprop:Generator_ColumnPropNameInRow="Year17" msprop:Generator_ColumnPropNameInTable="Year17Column" msprop:Generator_UserColumnName="Year17" type="xs:string" minOccurs="0" />
+              <xs:element name="Year18" msprop:Generator_ColumnVarNameInTable="columnYear18" msprop:Generator_ColumnPropNameInRow="Year18" msprop:Generator_ColumnPropNameInTable="Year18Column" msprop:Generator_UserColumnName="Year18" type="xs:string" minOccurs="0" />
+              <xs:element name="Year19" msprop:Generator_ColumnVarNameInTable="columnYear19" msprop:Generator_ColumnPropNameInRow="Year19" msprop:Generator_ColumnPropNameInTable="Year19Column" msprop:Generator_UserColumnName="Year19" type="xs:string" minOccurs="0" />
+              <xs:element name="Year20" msprop:Generator_ColumnVarNameInTable="columnYear20" msprop:Generator_ColumnPropNameInRow="Year20" msprop:Generator_ColumnPropNameInTable="Year20Column" msprop:Generator_UserColumnName="Year20" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

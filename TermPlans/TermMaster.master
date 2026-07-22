@@ -1,0 +1,40 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="TermMaster.master.cs" Inherits="TermPlans_TermMaster" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>SALAMA Web Illustration </title>
+   <meta http-equiv="X-UA-Compatible" content="IE=EmulateIE9"/> 
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body leftmargin="0" topmargin="0">
+    <form id="form1" runat="server">
+    <div align="center" style="text-align:left;">
+
+        <table cellpadding="0" cellspacing="0" style="width: 80px; border-right: #00ff99 1px solid; border-top: #00ff99 1px solid; border-left: #00ff99 1px solid; border-bottom: #00ff99 1px solid;" align="center">
+        <tr>
+            <td colspan="3">
+                <asp:Image ID="Image1" runat="server" ImageUrl="~/Images/top_bar_11.jpg" />
+            </td>          
+        </tr>
+        <tr>
+            <td colspan="3" style="text-align:left; border-bottom: 1px solid;">
+                <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+            
+                </asp:ContentPlaceHolder>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3" rowspan="2" style="height: 38px;text-align: center">
+                <span style="font-size: 8pt; color: #1f4b47; font-family: Verdana; vertical-align: middle; text-align: center;">
+        © SALAMA - Islamic Arab Insurance Company.Copyright 2021. All Rights Reserved.
+                </span>
+            </td>        
+        </tr>
+        </table>
+    </div>
+    </form>
+</body>
+</html>

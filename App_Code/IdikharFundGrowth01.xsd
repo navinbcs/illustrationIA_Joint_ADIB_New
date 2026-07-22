@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="IdikharFundGrowth01" targetNamespace="http://tempuri.org/IdikharFundGrowth01.xsd" xmlns:mstns="http://tempuri.org/IdikharFundGrowth01.xsd" xmlns="http://tempuri.org/IdikharFundGrowth01.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="IdikharFundGrowth01" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="IdikharFundGrowth01" msprop:Generator_UserDSName="IdikharFundGrowth01">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="IdikharFundGrowth01" msprop:Generator_TableClassName="IdikharFundGrowth01DataTable" msprop:Generator_TableVarName="tableIdikharFundGrowth01" msprop:Generator_TablePropName="_IdikharFundGrowth01" msprop:Generator_RowDeletingName="IdikharFundGrowth01RowDeleting" msprop:Generator_RowChangingName="IdikharFundGrowth01RowChanging" msprop:Generator_RowEvHandlerName="IdikharFundGrowth01RowChangeEventHandler" msprop:Generator_RowDeletedName="IdikharFundGrowth01RowDeleted" msprop:Generator_UserTableName="IdikharFundGrowth01" msprop:Generator_RowChangedName="IdikharFundGrowth01RowChanged" msprop:Generator_RowEvArgName="IdikharFundGrowth01RowChangeEvent" msprop:Generator_RowClassName="IdikharFundGrowth01Row">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="p_year" msprop:Generator_ColumnVarNameInTable="columnp_year" msprop:Generator_ColumnPropNameInRow="p_year" msprop:Generator_ColumnPropNameInTable="p_yearColumn" msprop:Generator_UserColumnName="p_year" type="xs:string" minOccurs="0" />
+              <xs:element name="prem_paid" msprop:Generator_ColumnVarNameInTable="columnprem_paid" msprop:Generator_ColumnPropNameInRow="prem_paid" msprop:Generator_ColumnPropNameInTable="prem_paidColumn" msprop:Generator_UserColumnName="prem_paid" type="xs:string" minOccurs="0" />
+              <xs:element name="fund" msprop:Generator_ColumnVarNameInTable="columnfund" msprop:Generator_ColumnPropNameInRow="fund" msprop:Generator_ColumnPropNameInTable="fundColumn" msprop:Generator_UserColumnName="fund" type="xs:string" minOccurs="0" />
+              <xs:element name="csv" msprop:Generator_ColumnVarNameInTable="columncsv" msprop:Generator_ColumnPropNameInRow="csv" msprop:Generator_ColumnPropNameInTable="csvColumn" msprop:Generator_UserColumnName="csv" type="xs:string" minOccurs="0" />
+              <xs:element name="Donation" msprop:Generator_ColumnVarNameInTable="columnDonation" msprop:Generator_ColumnPropNameInRow="Donation" msprop:Generator_ColumnPropNameInTable="DonationColumn" msprop:Generator_UserColumnName="Donation" type="xs:string" minOccurs="0" />
+              <xs:element name="DeathBenefit" msprop:Generator_ColumnVarNameInTable="columnDeathBenefit" msprop:Generator_ColumnPropNameInRow="DeathBenefit" msprop:Generator_ColumnPropNameInTable="DeathBenefitColumn" msprop:Generator_UserColumnName="DeathBenefit" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

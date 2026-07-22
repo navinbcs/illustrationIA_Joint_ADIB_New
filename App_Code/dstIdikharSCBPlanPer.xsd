@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dstIdikharSCBPlanPer" targetNamespace="http://tempuri.org/dstIdikharSCBPlanPer.xsd" xmlns:mstns="http://tempuri.org/dstIdikharSCBPlanPer.xsd" xmlns="http://tempuri.org/dstIdikharSCBPlanPer.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dstIdikharSCBPlanPer" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dstIdikharSCBPlanPer" msprop:Generator_UserDSName="dstIdikharSCBPlanPer">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Plan_x0020_Per" msprop:Generator_TableClassName="Plan_PerDataTable" msprop:Generator_TableVarName="tablePlan_Per" msprop:Generator_TablePropName="Plan_Per" msprop:Generator_RowDeletingName="Plan_PerRowDeleting" msprop:Generator_RowChangingName="Plan_PerRowChanging" msprop:Generator_RowEvHandlerName="Plan_PerRowChangeEventHandler" msprop:Generator_RowDeletedName="Plan_PerRowDeleted" msprop:Generator_UserTableName="Plan Per" msprop:Generator_RowChangedName="Plan_PerRowChanged" msprop:Generator_RowEvArgName="Plan_PerRowChangeEvent" msprop:Generator_RowClassName="Plan_PerRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PlanPer1" msprop:Generator_ColumnVarNameInTable="columnPlanPer1" msprop:Generator_ColumnPropNameInRow="PlanPer1" msprop:Generator_ColumnPropNameInTable="PlanPer1Column" msprop:Generator_UserColumnName="PlanPer1" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer2" msprop:Generator_ColumnVarNameInTable="columnPlanPer2" msprop:Generator_ColumnPropNameInRow="PlanPer2" msprop:Generator_ColumnPropNameInTable="PlanPer2Column" msprop:Generator_UserColumnName="PlanPer2" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer3" msprop:Generator_ColumnVarNameInTable="columnPlanPer3" msprop:Generator_ColumnPropNameInRow="PlanPer3" msprop:Generator_ColumnPropNameInTable="PlanPer3Column" msprop:Generator_UserColumnName="PlanPer3" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer4" msprop:Generator_ColumnVarNameInTable="columnPlanPer4" msprop:Generator_ColumnPropNameInRow="PlanPer4" msprop:Generator_ColumnPropNameInTable="PlanPer4Column" msprop:Generator_UserColumnName="PlanPer4" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer5" msprop:Generator_ColumnVarNameInTable="columnPlanPer5" msprop:Generator_ColumnPropNameInRow="PlanPer5" msprop:Generator_ColumnPropNameInTable="PlanPer5Column" msprop:Generator_UserColumnName="PlanPer5" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer6" msprop:Generator_ColumnVarNameInTable="columnPlanPer6" msprop:Generator_ColumnPropNameInRow="PlanPer6" msprop:Generator_ColumnPropNameInTable="PlanPer6Column" msprop:Generator_UserColumnName="PlanPer6" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer7" msprop:Generator_ColumnVarNameInTable="columnPlanPer7" msprop:Generator_ColumnPropNameInRow="PlanPer7" msprop:Generator_ColumnPropNameInTable="PlanPer7Column" msprop:Generator_UserColumnName="PlanPer7" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer8" msprop:Generator_ColumnVarNameInTable="columnPlanPer8" msprop:Generator_ColumnPropNameInRow="PlanPer8" msprop:Generator_ColumnPropNameInTable="PlanPer8Column" msprop:Generator_UserColumnName="PlanPer8" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer9" msprop:Generator_ColumnVarNameInTable="columnPlanPer9" msprop:Generator_ColumnPropNameInRow="PlanPer9" msprop:Generator_ColumnPropNameInTable="PlanPer9Column" msprop:Generator_UserColumnName="PlanPer9" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer10" msprop:Generator_ColumnVarNameInTable="columnPlanPer10" msprop:Generator_ColumnPropNameInRow="PlanPer10" msprop:Generator_ColumnPropNameInTable="PlanPer10Column" msprop:Generator_UserColumnName="PlanPer10" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer11" msprop:Generator_ColumnVarNameInTable="columnPlanPer11" msprop:Generator_ColumnPropNameInRow="PlanPer11" msprop:Generator_ColumnPropNameInTable="PlanPer11Column" msprop:Generator_UserColumnName="PlanPer11" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer12" msprop:Generator_ColumnVarNameInTable="columnPlanPer12" msprop:Generator_ColumnPropNameInRow="PlanPer12" msprop:Generator_ColumnPropNameInTable="PlanPer12Column" msprop:Generator_UserColumnName="PlanPer12" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer13" msprop:Generator_ColumnVarNameInTable="columnPlanPer13" msprop:Generator_ColumnPropNameInRow="PlanPer13" msprop:Generator_ColumnPropNameInTable="PlanPer13Column" msprop:Generator_UserColumnName="PlanPer13" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer14" msprop:Generator_ColumnVarNameInTable="columnPlanPer14" msprop:Generator_ColumnPropNameInRow="PlanPer14" msprop:Generator_ColumnPropNameInTable="PlanPer14Column" msprop:Generator_UserColumnName="PlanPer14" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer15" msprop:Generator_ColumnVarNameInTable="columnPlanPer15" msprop:Generator_ColumnPropNameInRow="PlanPer15" msprop:Generator_ColumnPropNameInTable="PlanPer15Column" msprop:Generator_UserColumnName="PlanPer15" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer16" msprop:Generator_ColumnVarNameInTable="columnPlanPer16" msprop:Generator_ColumnPropNameInRow="PlanPer16" msprop:Generator_ColumnPropNameInTable="PlanPer16Column" msprop:Generator_UserColumnName="PlanPer16" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer17" msprop:Generator_ColumnVarNameInTable="columnPlanPer17" msprop:Generator_ColumnPropNameInRow="PlanPer17" msprop:Generator_ColumnPropNameInTable="PlanPer17Column" msprop:Generator_UserColumnName="PlanPer17" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer18" msprop:Generator_ColumnVarNameInTable="columnPlanPer18" msprop:Generator_ColumnPropNameInRow="PlanPer18" msprop:Generator_ColumnPropNameInTable="PlanPer18Column" msprop:Generator_UserColumnName="PlanPer18" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer19" msprop:Generator_ColumnVarNameInTable="columnPlanPer19" msprop:Generator_ColumnPropNameInRow="PlanPer19" msprop:Generator_ColumnPropNameInTable="PlanPer19Column" msprop:Generator_UserColumnName="PlanPer19" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer20" msprop:Generator_ColumnVarNameInTable="columnPlanPer20" msprop:Generator_ColumnPropNameInRow="PlanPer20" msprop:Generator_ColumnPropNameInTable="PlanPer20Column" msprop:Generator_UserColumnName="PlanPer20" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

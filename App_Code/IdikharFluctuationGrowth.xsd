@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="IdikharFluctuationGrowth" targetNamespace="http://tempuri.org/IdikharFluctuationGrowth.xsd" xmlns:mstns="http://tempuri.org/IdikharFluctuationGrowth.xsd" xmlns="http://tempuri.org/IdikharFluctuationGrowth.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="IdikharFluctuationGrowth" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="IdikharFluctuationGrowth" msprop:Generator_DataSetName="IdikharFluctuationGrowth">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="FluctuationGrowth" msprop:Generator_TableClassName="FluctuationGrowthDataTable" msprop:Generator_TableVarName="tableFluctuationGrowth" msprop:Generator_TablePropName="FluctuationGrowth" msprop:Generator_RowDeletingName="FluctuationGrowthRowDeleting" msprop:Generator_RowChangingName="FluctuationGrowthRowChanging" msprop:Generator_RowEvHandlerName="FluctuationGrowthRowChangeEventHandler" msprop:Generator_RowDeletedName="FluctuationGrowthRowDeleted" msprop:Generator_UserTableName="FluctuationGrowth" msprop:Generator_RowChangedName="FluctuationGrowthRowChanged" msprop:Generator_RowEvArgName="FluctuationGrowthRowChangeEvent" msprop:Generator_RowClassName="FluctuationGrowthRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Age" msprop:Generator_ColumnVarNameInTable="columnAge" msprop:Generator_ColumnPropNameInRow="Age" msprop:Generator_ColumnPropNameInTable="AgeColumn" msprop:Generator_UserColumnName="Age" type="xs:string" minOccurs="0" />
+              <xs:element name="Contribution" msprop:Generator_ColumnVarNameInTable="columnContribution" msprop:Generator_ColumnPropNameInRow="Contribution" msprop:Generator_ColumnPropNameInTable="ContributionColumn" msprop:Generator_UserColumnName="Contribution" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

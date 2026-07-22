@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dstHyatSupJnFundGrowth" targetNamespace="http://tempuri.org/dstHyatSupJnFundGrowth.xsd" xmlns:mstns="http://tempuri.org/dstHyatSupJnFundGrowth.xsd" xmlns="http://tempuri.org/dstHyatSupJnFundGrowth.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dstHyatSupJnFundGrowth" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="dstHyatSupJnFundGrowth" msprop:Generator_UserDSName="dstHyatSupJnFundGrowth">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="FundGrowth" msprop:Generator_TableClassName="FundGrowthDataTable" msprop:Generator_TableVarName="tableFundGrowth" msprop:Generator_TablePropName="FundGrowth" msprop:Generator_RowDeletingName="FundGrowthRowDeleting" msprop:Generator_RowChangingName="FundGrowthRowChanging" msprop:Generator_RowEvHandlerName="FundGrowthRowChangeEventHandler" msprop:Generator_RowDeletedName="FundGrowthRowDeleted" msprop:Generator_UserTableName="FundGrowth" msprop:Generator_RowChangedName="FundGrowthRowChanged" msprop:Generator_RowEvArgName="FundGrowthRowChangeEvent" msprop:Generator_RowClassName="FundGrowthRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="P_Year" msprop:Generator_ColumnVarNameInTable="columnP_Year" msprop:Generator_ColumnPropNameInRow="P_Year" msprop:Generator_ColumnPropNameInTable="P_YearColumn" msprop:Generator_UserColumnName="P_Year" type="xs:string" minOccurs="0" />
+              <xs:element name="Prem_Paid" msprop:Generator_ColumnVarNameInTable="columnPrem_Paid" msprop:Generator_ColumnPropNameInRow="Prem_Paid" msprop:Generator_ColumnPropNameInTable="Prem_PaidColumn" msprop:Generator_UserColumnName="Prem_Paid" type="xs:string" minOccurs="0" />
+              <xs:element name="fund" msprop:Generator_ColumnVarNameInTable="columnfund" msprop:Generator_ColumnPropNameInRow="fund" msprop:Generator_ColumnPropNameInTable="fundColumn" msprop:Generator_UserColumnName="fund" type="xs:string" minOccurs="0" />
+              <xs:element name="csv" msprop:Generator_ColumnVarNameInTable="columncsv" msprop:Generator_ColumnPropNameInRow="csv" msprop:Generator_ColumnPropNameInTable="csvColumn" msprop:Generator_UserColumnName="csv" type="xs:string" minOccurs="0" />
+              <xs:element name="p_year1" msprop:Generator_ColumnVarNameInTable="columnp_year1" msprop:Generator_ColumnPropNameInRow="p_year1" msprop:Generator_ColumnPropNameInTable="p_year1Column" msprop:Generator_UserColumnName="p_year1" type="xs:string" minOccurs="0" />
+              <xs:element name="prem_paid1" msprop:Generator_ColumnVarNameInTable="columnprem_paid1" msprop:Generator_ColumnPropNameInRow="prem_paid1" msprop:Generator_ColumnPropNameInTable="prem_paid1Column" msprop:Generator_UserColumnName="prem_paid1" type="xs:string" minOccurs="0" />
+              <xs:element name="fund1" msprop:Generator_ColumnVarNameInTable="columnfund1" msprop:Generator_ColumnPropNameInRow="fund1" msprop:Generator_ColumnPropNameInTable="fund1Column" msprop:Generator_UserColumnName="fund1" type="xs:string" minOccurs="0" />
+              <xs:element name="csv1" msprop:Generator_ColumnVarNameInTable="columncsv1" msprop:Generator_ColumnPropNameInRow="csv1" msprop:Generator_ColumnPropNameInTable="csv1Column" msprop:Generator_UserColumnName="csv1" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

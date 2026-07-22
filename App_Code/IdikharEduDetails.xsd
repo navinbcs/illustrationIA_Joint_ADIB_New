@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="IdikharEduDetails" targetNamespace="http://tempuri.org/IdikharEduDetails.xsd" xmlns:mstns="http://tempuri.org/IdikharEduDetails.xsd" xmlns="http://tempuri.org/IdikharEduDetails.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="IdikharEduDetails" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="IdikharEduDetails" msprop:Generator_UserDSName="IdikharEduDetails">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="EducationDetails" msprop:Generator_TableClassName="EducationDetailsDataTable" msprop:Generator_TableVarName="tableEducationDetails" msprop:Generator_RowChangedName="EducationDetailsRowChanged" msprop:Generator_TablePropName="EducationDetails" msprop:Generator_RowDeletingName="EducationDetailsRowDeleting" msprop:Generator_RowChangingName="EducationDetailsRowChanging" msprop:Generator_RowEvHandlerName="EducationDetailsRowChangeEventHandler" msprop:Generator_RowDeletedName="EducationDetailsRowDeleted" msprop:Generator_RowClassName="EducationDetailsRow" msprop:Generator_UserTableName="EducationDetails" msprop:Generator_RowEvArgName="EducationDetailsRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PlanYear" msprop:Generator_ColumnVarNameInTable="columnPlanYear" msprop:Generator_ColumnPropNameInRow="PlanYear" msprop:Generator_ColumnPropNameInTable="PlanYearColumn" msprop:Generator_UserColumnName="PlanYear" type="xs:string" minOccurs="0" />
+              <xs:element name="ChildOne" msprop:Generator_ColumnVarNameInTable="columnChildOne" msprop:Generator_ColumnPropNameInRow="ChildOne" msprop:Generator_ColumnPropNameInTable="ChildOneColumn" msprop:Generator_UserColumnName="ChildOne" type="xs:string" minOccurs="0" />
+              <xs:element name="ChildTwo" msprop:Generator_ColumnVarNameInTable="columnChildTwo" msprop:Generator_ColumnPropNameInRow="ChildTwo" msprop:Generator_ColumnPropNameInTable="ChildTwoColumn" msprop:Generator_UserColumnName="ChildTwo" type="xs:string" minOccurs="0" />
+              <xs:element name="ChildThree" msprop:Generator_ColumnVarNameInTable="columnChildThree" msprop:Generator_ColumnPropNameInRow="ChildThree" msprop:Generator_ColumnPropNameInTable="ChildThreeColumn" msprop:Generator_UserColumnName="ChildThree" type="xs:string" minOccurs="0" />
+              <xs:element name="ChildFour" msprop:Generator_ColumnVarNameInTable="columnChildFour" msprop:Generator_ColumnPropNameInRow="ChildFour" msprop:Generator_ColumnPropNameInTable="ChildFourColumn" msprop:Generator_UserColumnName="ChildFour" type="xs:string" minOccurs="0" />
+              <xs:element name="EncashValue" msprop:Generator_ColumnVarNameInTable="columnEncashValue" msprop:Generator_ColumnPropNameInRow="EncashValue" msprop:Generator_ColumnPropNameInTable="EncashValueColumn" msprop:Generator_UserColumnName="EncashValue" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,85 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Hyat2.master.cs" Inherits="Hyat_Hyat2" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+     <title>SALAMA Web Illustration  </title>
+ <meta http-equiv="X-UA-Compatible" content="IE=EmulateIE9"/> 
+<%--<meta http-equiv="x-ua-compatible" content="IE=11"/>--%>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    
+    </asp:ContentPlaceHolder>
+     <style type="text/css">
+         .auto-style1 {
+             height: 21px;
+             width: 17%;
+         }
+         .auto-style2 {
+             height: 21px;
+         }
+     </style>
+</head>
+<body leftmargin="0" topmargin="0">
+    <form id="form1" runat="server">
+    <div align="center" style="text-align:left;">
+
+        <table cellpadding="0" cellspacing="0" style="width: 80px; border-right: #00ff99 1px solid; border-top: #00ff99 1px solid; border-left: #00ff99 1px solid; border-bottom: #00ff99 1px solid;" align="center">
+        <tr>
+            <td colspan="3">
+                <asp:Image ID="Image1" runat="server" ImageUrl="~/Images/top_bar_11.jpg" />
+            </td>          
+        </tr>
+                  <tr>
+              <td colspan="3">
+            <%--<table width="65%" align="center">
+                        <tr>
+                              <td width="10%" >
+                            <asp:Label ID="Label1" runat="server"
+                        Font-Names="Verdana" Font-Size="12px"
+                        ForeColor="#1A686D" Text="User Name :"
+                        Width="100px" style="text-align: center" Font-Bold="True"></asp:Label></td>
+                            <td style="text-align: left;" class="auto-style1" >
+                               <asp:LoginName
+                            ID="LoginName1" runat="server"
+                            Font-Bold="True" Font-Names="Verdana"
+                            Font-Size="12px" ForeColor="#1A686D"  />
+                            </td>
+                            <td colspan="2" style="text-align: center;" class="auto-style2">
+                              
+                         
+<a href="../Main.aspx" > <strong style="font-size: 12px; color: #ff00cc; font-family: Verdana">
+    Home</strong></a>
+                                
+                            </td>
+                       
+                             <td width="5%"  >  
+                               <asp:LoginStatus ID="LoginStatus1"
+                    runat="server" Font-Bold="True"
+                    Font-Names="Verdana" Font-Size="12px"
+                    ForeColor="#FF00CC"  style="text-align: center" OnLoggingOut="LoginStatus1_LoggingOut" />
+                              </td>
+                              </tr>
+                              
+                              </table>--%>
+                     </td>          
+        </tr>
+        <tr>
+            <td colspan="3" style="text-align:left; border-bottom: 1px solid;">
+                <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+            
+                </asp:ContentPlaceHolder>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3" rowspan="2" style="height: 38px;text-align: center">
+                <span style="font-size: 8pt; color: #1f4b47; font-family: Verdana; vertical-align: middle; text-align: center;">
+        © SALAMA - Islamic Arab Insurance Company.Copyright 2021. All Rights Reserved.
+                </span>
+            </td>        
+        </tr>
+        </table>
+    </div>
+    </form>
+</body>
+</html>

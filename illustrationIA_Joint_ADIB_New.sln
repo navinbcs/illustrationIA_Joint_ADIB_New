@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11709.299 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "illustrationIA_Joint_ADIB_New", ".", "{EEA1864E-669A-4FD7-82A2-C75D08C079EA}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_60534"
+		Debug.AspNetCompiler.PhysicalPath = "..\illustrationIA_Joint_ADIB_New\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_60534\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_60534"
+		Release.AspNetCompiler.PhysicalPath = "..\illustrationIA_Joint_ADIB_New\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_60534\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "60563"
+		SlnRelativePath = "..\illustrationIA_Joint_ADIB_New\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EEA1864E-669A-4FD7-82A2-C75D08C079EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEA1864E-669A-4FD7-82A2-C75D08C079EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E4EA3519-CC88-4C9A-B962-247D5E4F0B81}
+	EndGlobalSection
+EndGlobal

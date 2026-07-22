@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dstIdikharSCBPlanPer2" targetNamespace="http://tempuri.org/dstIdikharSCBPlanPer2.xsd" xmlns:mstns="http://tempuri.org/dstIdikharSCBPlanPer2.xsd" xmlns="http://tempuri.org/dstIdikharSCBPlanPer2.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dstIdikharSCBPlanPer2" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dstIdikharSCBPlanPer2" msprop:Generator_UserDSName="dstIdikharSCBPlanPer2">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Plan_x0020_Per2" msprop:Generator_TableClassName="Plan_Per2DataTable" msprop:Generator_TableVarName="tablePlan_Per2" msprop:Generator_TablePropName="Plan_Per2" msprop:Generator_RowDeletingName="Plan_Per2RowDeleting" msprop:Generator_RowChangingName="Plan_Per2RowChanging" msprop:Generator_RowEvHandlerName="Plan_Per2RowChangeEventHandler" msprop:Generator_RowDeletedName="Plan_Per2RowDeleted" msprop:Generator_UserTableName="Plan Per2" msprop:Generator_RowChangedName="Plan_Per2RowChanged" msprop:Generator_RowEvArgName="Plan_Per2RowChangeEvent" msprop:Generator_RowClassName="Plan_Per2Row">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PlanPer21" msprop:Generator_ColumnVarNameInTable="columnPlanPer21" msprop:Generator_ColumnPropNameInRow="PlanPer21" msprop:Generator_ColumnPropNameInTable="PlanPer21Column" msprop:Generator_UserColumnName="PlanPer21" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer22" msprop:Generator_ColumnVarNameInTable="columnPlanPer22" msprop:Generator_ColumnPropNameInRow="PlanPer22" msprop:Generator_ColumnPropNameInTable="PlanPer22Column" msprop:Generator_UserColumnName="PlanPer22" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer23" msprop:Generator_ColumnVarNameInTable="columnPlanPer23" msprop:Generator_ColumnPropNameInRow="PlanPer23" msprop:Generator_ColumnPropNameInTable="PlanPer23Column" msprop:Generator_UserColumnName="PlanPer23" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer24" msprop:Generator_ColumnVarNameInTable="columnPlanPer24" msprop:Generator_ColumnPropNameInRow="PlanPer24" msprop:Generator_ColumnPropNameInTable="PlanPer24Column" msprop:Generator_UserColumnName="PlanPer24" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer25" msprop:Generator_ColumnVarNameInTable="columnPlanPer25" msprop:Generator_ColumnPropNameInRow="PlanPer25" msprop:Generator_ColumnPropNameInTable="PlanPer25Column" msprop:Generator_UserColumnName="PlanPer25" type="xs:string" minOccurs="0" />
+              <xs:element name="PlanPer26" msprop:Generator_ColumnVarNameInTable="columnPlanPer26" msprop:Generator_ColumnPropNameInRow="PlanPer26" msprop:Generator_ColumnPropNameInTable="PlanPer26Column" msprop:Generator_UserColumnName="PlanPer26" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

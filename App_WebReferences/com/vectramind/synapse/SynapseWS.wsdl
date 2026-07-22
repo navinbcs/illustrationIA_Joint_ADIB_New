@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="GetAvailableCredits">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="strUser" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strPwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAvailableCreditsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAvailableCreditsResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCreditsExpiryDate">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="strUser" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strPwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCreditsExpiryDateResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetCreditsExpiryDateResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetUserExpiryDate">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="strUser" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strPwd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetUserExpiryDateResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetUserExpiryDateResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SubmitCampaigns">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UserName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Message" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="oMesgType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="SenderID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MsgDestinations" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strSchedule" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ScheduleTime" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DLREnable" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SubmitCampaignsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SubmitCampaignsResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCampaignStatus">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="strUser" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strPwd" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MessageID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCampaignStatusResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetCampaignStatusResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SubmitMessage">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UserName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Message" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="oMesgType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="SenderID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MsgDestinations" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DLREnable" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SubmitMessageResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SubmitMessageResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMessageStatus">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="strUser" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="strPwd" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MessageID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMessageStatusResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMessageStatusResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="GetAvailableCreditsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAvailableCredits" />
+  </wsdl:message>
+  <wsdl:message name="GetAvailableCreditsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAvailableCreditsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetCreditsExpiryDateSoapIn">
+    <wsdl:part name="parameters" element="tns:GetCreditsExpiryDate" />
+  </wsdl:message>
+  <wsdl:message name="GetCreditsExpiryDateSoapOut">
+    <wsdl:part name="parameters" element="tns:GetCreditsExpiryDateResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetUserExpiryDateSoapIn">
+    <wsdl:part name="parameters" element="tns:GetUserExpiryDate" />
+  </wsdl:message>
+  <wsdl:message name="GetUserExpiryDateSoapOut">
+    <wsdl:part name="parameters" element="tns:GetUserExpiryDateResponse" />
+  </wsdl:message>
+  <wsdl:message name="SubmitCampaignsSoapIn">
+    <wsdl:part name="parameters" element="tns:SubmitCampaigns" />
+  </wsdl:message>
+  <wsdl:message name="SubmitCampaignsSoapOut">
+    <wsdl:part name="parameters" element="tns:SubmitCampaignsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetCampaignStatusSoapIn">
+    <wsdl:part name="parameters" element="tns:GetCampaignStatus" />
+  </wsdl:message>
+  <wsdl:message name="GetCampaignStatusSoapOut">
+    <wsdl:part name="parameters" element="tns:GetCampaignStatusResponse" />
+  </wsdl:message>
+  <wsdl:message name="SubmitMessageSoapIn">
+    <wsdl:part name="parameters" element="tns:SubmitMessage" />
+  </wsdl:message>
+  <wsdl:message name="SubmitMessageSoapOut">
+    <wsdl:part name="parameters" element="tns:SubmitMessageResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMessageStatusSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMessageStatus" />
+  </wsdl:message>
+  <wsdl:message name="GetMessageStatusSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMessageStatusResponse" />
+  </wsdl:message>
+  <wsdl:portType name="SynapseWsSoap">
+    <wsdl:operation name="GetAvailableCredits">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Get the available credits of user.</wsdl:documentation>
+      <wsdl:input message="tns:GetAvailableCreditsSoapIn" />
+      <wsdl:output message="tns:GetAvailableCreditsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCreditsExpiryDate">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Get Credits Expiry Date.</wsdl:documentation>
+      <wsdl:input message="tns:GetCreditsExpiryDateSoapIn" />
+      <wsdl:output message="tns:GetCreditsExpiryDateSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetUserExpiryDate">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Get User Expiry Date.</wsdl:documentation>
+      <wsdl:input message="tns:GetUserExpiryDateSoapIn" />
+      <wsdl:output message="tns:GetUserExpiryDateSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SubmitCampaigns">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Submit a Campaign. oMesgType (0-English,8-Arabic), MsgDestination: Comma delimited mobiles, Schedule (Y/N), ScheduleTime (24 Hours in Registered Time Zone - Format : MM/dd/yyyy HH:MM:SS), DLREnable : (0 - Disable, 1 - Enable)</wsdl:documentation>
+      <wsdl:input message="tns:SubmitCampaignsSoapIn" />
+      <wsdl:output message="tns:SubmitCampaignsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCampaignStatus">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Get the status of the submitted campaign.</wsdl:documentation>
+      <wsdl:input message="tns:GetCampaignStatusSoapIn" />
+      <wsdl:output message="tns:GetCampaignStatusSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SubmitMessage">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Submit Quick SMS. oMesgType (0-English,8-Arabic), MsgDestinations: Comma delimited mobiles, DLREnable: (0 - Disable, 1 - Enable)</wsdl:documentation>
+      <wsdl:input message="tns:SubmitMessageSoapIn" />
+      <wsdl:output message="tns:SubmitMessageSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMessageStatus">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Get the status of the submitted Quicksms.</wsdl:documentation>
+      <wsdl:input message="tns:GetMessageStatusSoapIn" />
+      <wsdl:output message="tns:GetMessageStatusSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="SynapseWsSoap" type="tns:SynapseWsSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetAvailableCredits">
+      <soap:operation soapAction="http://tempuri.org/GetAvailableCredits" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreditsExpiryDate">
+      <soap:operation soapAction="http://tempuri.org/GetCreditsExpiryDate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUserExpiryDate">
+      <soap:operation soapAction="http://tempuri.org/GetUserExpiryDate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SubmitCampaigns">
+      <soap:operation soapAction="http://tempuri.org/SubmitCampaigns" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCampaignStatus">
+      <soap:operation soapAction="http://tempuri.org/GetCampaignStatus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SubmitMessage">
+      <soap:operation soapAction="http://tempuri.org/SubmitMessage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMessageStatus">
+      <soap:operation soapAction="http://tempuri.org/GetMessageStatus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="SynapseWsSoap12" type="tns:SynapseWsSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetAvailableCredits">
+      <soap12:operation soapAction="http://tempuri.org/GetAvailableCredits" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCreditsExpiryDate">
+      <soap12:operation soapAction="http://tempuri.org/GetCreditsExpiryDate" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUserExpiryDate">
+      <soap12:operation soapAction="http://tempuri.org/GetUserExpiryDate" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SubmitCampaigns">
+      <soap12:operation soapAction="http://tempuri.org/SubmitCampaigns" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCampaignStatus">
+      <soap12:operation soapAction="http://tempuri.org/GetCampaignStatus" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SubmitMessage">
+      <soap12:operation soapAction="http://tempuri.org/SubmitMessage" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMessageStatus">
+      <soap12:operation soapAction="http://tempuri.org/GetMessageStatus" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="SynapseWs">
+    <wsdl:port name="SynapseWsSoap" binding="tns:SynapseWsSoap">
+      <soap:address location="http://synapse.vectramind.com/api/SynapseWS.asmx" />
+    </wsdl:port>
+    <wsdl:port name="SynapseWsSoap12" binding="tns:SynapseWsSoap12">
+      <soap12:address location="http://synapse.vectramind.com/api/SynapseWS.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

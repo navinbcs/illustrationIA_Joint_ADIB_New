@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="HyatRegularWithdrawal" targetNamespace="http://tempuri.org/HyatRegularWithdrawal.xsd" xmlns:mstns="http://tempuri.org/HyatRegularWithdrawal.xsd" xmlns="http://tempuri.org/HyatRegularWithdrawal.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="HyatRegularWithdrawal" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="HyatRegularWithdrawal" msprop:Generator_UserDSName="HyatRegularWithdrawal">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="RegWithdrawal" msprop:Generator_TableClassName="RegWithdrawalDataTable" msprop:Generator_TableVarName="tableRegWithdrawal" msprop:Generator_TablePropName="RegWithdrawal" msprop:Generator_RowDeletingName="RegWithdrawalRowDeleting" msprop:Generator_RowChangingName="RegWithdrawalRowChanging" msprop:Generator_RowEvHandlerName="RegWithdrawalRowChangeEventHandler" msprop:Generator_RowDeletedName="RegWithdrawalRowDeleted" msprop:Generator_UserTableName="RegWithdrawal" msprop:Generator_RowChangedName="RegWithdrawalRowChanged" msprop:Generator_RowEvArgName="RegWithdrawalRowChangeEvent" msprop:Generator_RowClassName="RegWithdrawalRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="To" msprop:Generator_ColumnVarNameInTable="columnTo" msprop:Generator_ColumnPropNameInRow="To" msprop:Generator_ColumnPropNameInTable="ToColumn" msprop:Generator_UserColumnName="To" type="xs:string" minOccurs="0" />
+              <xs:element name="From" msprop:Generator_ColumnVarNameInTable="columnFrom" msprop:Generator_ColumnPropNameInRow="From" msprop:Generator_ColumnPropNameInTable="FromColumn" msprop:Generator_UserColumnName="From" type="xs:string" minOccurs="0" />
+              <xs:element name="Amount" msprop:Generator_ColumnVarNameInTable="columnAmount" msprop:Generator_ColumnPropNameInRow="Amount" msprop:Generator_ColumnPropNameInTable="AmountColumn" msprop:Generator_UserColumnName="Amount" type="xs:string" minOccurs="0" />
+              <xs:element name="Freq" msprop:Generator_ColumnVarNameInTable="columnFreq" msprop:Generator_ColumnPropNameInRow="Freq" msprop:Generator_ColumnPropNameInTable="FreqColumn" msprop:Generator_UserColumnName="Freq" type="xs:string" minOccurs="0" />
+              <xs:element name="NoWid" msprop:Generator_ColumnVarNameInTable="columnNoWid" msprop:Generator_ColumnPropNameInRow="NoWid" msprop:Generator_ColumnPropNameInTable="NoWidColumn" msprop:Generator_UserColumnName="NoWid" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

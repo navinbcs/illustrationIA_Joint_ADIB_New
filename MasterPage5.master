@@ -1,0 +1,77 @@
+<%@ Master Language="VB" CodeFile="MasterPage5.master.vb" Inherits="MasterPage5" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head runat="server">
+      <meta http-equiv="X-UA-Compatible" content="IE=7"/>  
+    <title>  
+SAVINGS / INVESTMENT/ TERMS AND PROTECTION PLANS  
+</title>
+ <script type="text/javascript"> 
+   function DoOnclick() {   
+     window.close();  
+   }
+  </script> 
+<%--  <script type="text/javascript" language="javascript">
+ window.onload=blinkOn;
+ 
+function blinkOn()
+{
+  document.getElementById("blink").style.color="red"
+  setTimeout("blinkOff()",2000000)
+}
+ 
+function blinkOff()
+{
+  document.getElementById("blink").style.color="white"
+  setTimeout("blinkOn()",0)
+}
+ 
+ 
+ 
+</script>--%>
+
+</head>
+<body leftmargin="0" topmargin="0">
+    <form id="form1" runat="server">
+    <div align="center" style="text-align:left; ">
+        <table cellpadding="0" cellspacing="0"
+            style=" " align="center">
+            
+            <tr>
+                <td colspan="2" style="height: 62px; text-align: center;">
+                    <asp:Image ID="Image1" runat="server"
+                        ImageUrl="~/images/top_bar_1.jpg" /></td>
+            </tr>
+            <tr>
+            <td style="height: 46px">
+                              
+                                 </td>
+                              </tr>
+                              
+                        
+                        
+                        </table>
+        <table align="center">
+       
+            <tr>
+                <td colspan="2" style="text-align:left; border-bottom: 1px solid;">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1"
+                        runat="server">
+                    </asp:ContentPlaceHolder>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" rowspan="2" style="height: 38px;
+                    text-align: center">
+                    <span style="font-size: 8pt; color: #1f4b47;
+                        font-family: Verdana; vertical-align: middle; text-align: center;">© SALAMA
+                        - Islamic Arab Insurance Company.
+                        Copyright 2021. All Rights Reserved.</span></td>
+            </tr>
+            </table>
+    </div>
+    </form>
+</body>
+</html>
