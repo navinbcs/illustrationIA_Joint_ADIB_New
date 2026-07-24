@@ -230,6 +230,36 @@
 
 ---
 
+## TC-16 – Wealth Plus DOB year list covers ages 18–70
+
+| Field | Detail |
+|---|---|
+| **ID** | TC-16 |
+| **Title** | Wealth Plus DOB year list covers ages 18–70 |
+| **Priority** | High |
+| **Type** | Functional |
+| **Steps** | 1. Open Savings / Wealth Plus<br>2. Open Year dropdown<br>3. Confirm min year = current year − 71 and max year = current year − 18<br>4. Select a DOB that yields age 18<br>5. Select a DOB that yields age 70 |
+| **Expected** | Year list is dynamic (not hardcoded 1946–2004); ages 18 and 70 are selectable; Age shows Last Birthday age |
+| **Status** | ☐ Pass ☐ Fail ☐ Blocked |
+| **Actual / Notes** | |
+
+---
+
+## TC-17 – Wealth Plus DOB month default and age validation
+
+| Field | Detail |
+|---|---|
+| **ID** | TC-17 |
+| **Title** | Wealth Plus DOB month default and age validation |
+| **Priority** | Medium |
+| **Type** | Functional |
+| **Steps** | 1. Open Savings / Wealth Plus on first load<br>2. Confirm Month default is Jan<br>3. Select a DOB with age under 18 or over 70 |
+| **Expected** | Month defaults to Jan; error *"Age cannot be more than 70 or less than 18"*; Day resets to 1 and Year to 1980; Generate disabled until age is 18–70 |
+| **Status** | ☐ Pass ☐ Fail ☐ Blocked |
+| **Actual / Notes** | |
+
+---
+
 ## Execution summary
 
 | ID | Title | Priority | Result | Tester | Date |
@@ -248,6 +278,9 @@
 | TC-12 | Hemaya Plus | Medium | | | |
 | TC-13 | Non-FAB Idikhar regression | Medium | | | |
 | TC-14 | Non-FAB Secure regression | Medium | | | |
+| TC-15 | IPS2-S Single for FAB | High | | | |
+| TC-16 | Wealth Plus DOB year 18–70 | High | | | |
+| TC-17 | Wealth Plus DOB month/age | Medium | | | |
 
 **Overall result:** ☐ Pass ☐ Fail  
 **Sign-off:** __________________  **Date:** __________

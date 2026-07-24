@@ -180,7 +180,10 @@ public partial class Savings_Default : System.Web.UI.Page
                     ArrayList AlYear = new ArrayList();
                     Thread.CurrentThread.CurrentCulture = new CultureInfo("en-US");
                     int i;
-                    for (i = 1946; i <= 2004; i++)
+                    // Dynamic year list for allowed age band 18–70 (covers birthday edge years)
+                    int cyear = Convert.ToInt16(DateTime.Now.Year - 71);
+                    int Eyear = Convert.ToInt16(DateTime.Now.Year - 18);
+                    for (i = cyear; i <= Eyear; i++)
                         AlYear.Add(i);
                     ArrayList AlMonth = new ArrayList();
                     string monthName = "";
@@ -198,7 +201,7 @@ public partial class Savings_Default : System.Web.UI.Page
                         DropYear.SelectedValue = "1980";
                         DropMonth.DataSource = AlMonth;
                         DropMonth.DataBind();
-                        DropMonth.SelectedValue = "1";
+                        DropMonth.SelectedValue = "Jan";
                         year = Int32.Parse(DropYear.SelectedValue);
                         month = DateTime.ParseExact(DropMonth.SelectedValue, "MMM", CultureInfo.InvariantCulture).Month;
                         BindDays(year, month);

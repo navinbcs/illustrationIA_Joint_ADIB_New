@@ -4,8 +4,8 @@
 |---|---|
 | **Document title** | FAB Agreement Relaunch – Illustration Portal Configuration |
 | **Product / system** | Salama Illustration Portal (Joint ADIB / FAB) |
-| **Version** | 1.0 |
-| **Date** | 22 July 2026 |
+| **Version** | 1.1 |
+| **Date** | 24 July 2026 |
 | **Status** | Draft for implementation / UAT |
 | **Distributor** | FAB (`disb_uid` / `tblauth_bank_name` = `fab`) |
 
@@ -102,6 +102,16 @@ New FAB distributor shall support the following plan codes:
 | **FR-16** | `Bank_Master` shall contain FAB (`username = fab`) so Main page and product entitlements resolve correctly. | Must |
 | **FR-17** | Product entitlements for FAB shall be maintained in the relevant master/user tables (`Bank_Project_Master`, `Hyat_Product_user_master`, `Term_Product_user_master`, `tbl_usr_prod`, as applicable). | Must |
 
+### 4.5 Wealth Plus (Savings) – Date of Birth
+
+Wealth Plus (`/Savings/default.aspx`) uses Day / Month / Year dropdowns. Age must be **18–70** (last birthday). Year list must stay aligned with that band every calendar year.
+
+| Req ID | Requirement | Priority |
+|---|---|---|
+| **FR-18** | On Wealth Plus (Savings), the Date of Birth **Year** dropdown shall be populated dynamically as **(current year − 71) through (current year − 18)** so ages **18–70** remain selectable (including birthday edge years). Hardcoded ranges (e.g. 1946–2004) shall not be used. | Must |
+| **FR-19** | On Wealth Plus (Savings), the Date of Birth **Month** dropdown default shall be **`Jan`** (matching `MMM` list values). Using numeric `"1"` is invalid and shall not be used. | Must |
+| **FR-20** | Age outside **18–70** shall show *"Age cannot be more than 70 or less than 18"*, reset DOB to a valid default (Day `1`, Year `1980`), and disable Generate until age is valid. | Must |
+
 ---
 
 ## 5. Non-functional requirements
@@ -139,6 +149,7 @@ New FAB distributor shall support the following plan codes:
 | **AC-06** | Wealth Plus illustration generates with **WP2** or **WP2+** as applicable. |
 | **AC-07** | Hemaya Plus illustration generates with applicable **HEM3 / HEM3-S / HEM3-JR / HEM4** codes. |
 | **AC-08** | Non-FAB banks retain previous Idikhar / Secure behaviour (no unintended regression). |
+| **AC-09** | Wealth Plus DOB Year list spans (current year − 71)…(current year − 18); ages 18 and 70 are selectable; Month defaults to Jan; invalid age shows error and blocks Generate. |
 
 ---
 
@@ -154,6 +165,7 @@ New FAB distributor shall support the following plan codes:
 | FR-12, FR-13 (IPS2-S) | TC-15 |
 | FR-07, FR-08 (IP2) | TC-06 (verify IP2 on report) |
 | FR-15, FR-16 | TC-01 |
+| FR-18, FR-19, FR-20 | TC-16, TC-17 |
 | NFR-01 | TC-13, TC-14 |
 
 Test case files:
@@ -186,7 +198,8 @@ Test case files:
 | Idikhar Plus report plan code **IP2** | **Done in code** (`Percent=IP2`) |
 | Wealth Plus DB grant (WP2 / WP2+) | **Run** `Scripts/FAB_Grant_Wealth_Hemaya.sql` |
 | Hemaya Plus DB grant (HEM*) | **Run** `Scripts/FAB_Grant_Wealth_Hemaya.sql` |
-| UAT execution & sign-off | **Remaining** (TC-01–15) |
+| Wealth Plus DOB year range 18–70 + Month default Jan | **Done in code** (`Savings/Default.aspx.cs`) |
+| UAT execution & sign-off | **Remaining** (TC-01–17) |
 
 ---
 
