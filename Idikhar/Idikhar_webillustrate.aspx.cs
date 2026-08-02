@@ -1581,7 +1581,7 @@ return;
 
             }
 
-                ReportParameter[] parameters = new ReportParameter[21];
+                ReportParameter[] parameters = new ReportParameter[22];
 
            //     if (withdraw_bln == 1)
               if( PBR >10)
@@ -1834,7 +1834,13 @@ return;
 
                 }
 
-
+                string encashmentNote = "";
+                string bankUid = Session["disb_uid"] != null ? Session["disb_uid"].ToString().ToUpper() : "";
+                if (bankUid == "FAB" || bankUid == "ADIB")
+                {
+                    encashmentNote = "* The actual encashment value will be net of any upfront bonus in the first year as upfront bonus is fully recaptured in the first year";
+                }
+                parameters[21] = new ReportParameter("EncashmentNote", encashmentNote);
 
                 reportViewer1.LocalReport.SetParameters(parameters);
 

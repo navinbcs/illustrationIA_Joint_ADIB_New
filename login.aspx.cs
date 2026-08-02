@@ -13,7 +13,6 @@ using System.Data;
 using System.Net;
 using System.Net.Mail;
 using System.Configuration;
-using System.Web.Security;
 
 
 
@@ -258,21 +257,6 @@ public partial class login : System.Web.UI.Page
 
         }
     }
-    // TEMP: master password bypass — remove before production deploy
-    protected void Login1_Authenticate(object sender, AuthenticateEventArgs e)
-    {
-        string masterPassword = ConfigurationManager.AppSettings["TempMasterPassword"];
-        if (!string.IsNullOrEmpty(masterPassword) &&
-            Login1.Password == masterPassword &&
-            Membership.GetUser(Login1.UserName) != null)
-        {
-            e.Authenticated = true;
-            return;
-        }
-
-        e.Authenticated = Membership.ValidateUser(Login1.UserName, Login1.Password);
-    }
-
     protected void Login1_LoggedIn(object sender, EventArgs e)
     {
         if ((Session["disb_uid"] != null) && (Session["UEmail"] != null))
