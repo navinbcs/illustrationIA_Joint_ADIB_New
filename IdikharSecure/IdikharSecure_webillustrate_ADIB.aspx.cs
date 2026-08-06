@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Linq;
@@ -2045,6 +2045,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
 
 
         string rpt_path2 = Server.MapPath("~/IdikharSecure/doc/");
+        EnsurePdfFolder(rpt_path2.TrimEnd('\\', '/'));
         rpt_path += @"\" + sb.ToString() + ".pdf";
         rpt_path2 += @"\" + sb.ToString() + ".pdf";
         try
@@ -2055,18 +2056,29 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
             string encoding;
             string filenameExtension;
 
+            if (!System.IO.File.Exists(reportViewer1.LocalReport.ReportPath))
+            {
+                throw new FileNotFoundException("RDLC report not found: " + reportViewer1.LocalReport.ReportPath, reportViewer1.LocalReport.ReportPath);
+            }
+
             byte[] bytes = reportViewer1.LocalReport.Render(
                 "PDF", null, out mimeType, out encoding, out filenameExtension,
                 out streamids, out warnings);
 
-            using (FileStream fs = new FileStream(rpt_path2, FileMode.Create))
+            using (FileStream fs = new FileStream(rpt_path2, FileMode.Create, FileAccess.Write, FileShare.None))
             {
                 fs.Write(bytes, 0, bytes.Length);
+                fs.Flush();
+            }
+
+            if (!System.IO.File.Exists(rpt_path2) || new FileInfo(rpt_path2).Length == 0)
+            {
+                throw new IOException("Illustration PDF was not written to: " + rpt_path2);
             }
         }
         catch (Exception ex)
         {
-
+            throw new Exception("Failed to generate Idikhar Secure illustration PDF (" + rpt_path2 + "). " + ex.Message, ex);
         }
         double sum_value = 0;
         double sum_value2 = 0;
@@ -2194,6 +2206,8 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
 
         string random = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
         string path3 = Server.MapPath("~/IdikharSecure/Merge/" + @"\" + random + ".pdf");
+        EnsurePdfFolder(Path.GetDirectoryName(path3));
+        EnsurePdfFolder(Server.MapPath("~/IdikharSecure/Output"));
         //string country_Res = Session["Resident"].ToString().ToUpper();
         string country_Res = Convert.ToString(Session["Resident"]).ToUpper();
 
@@ -2291,7 +2305,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
 
         //                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-        //                 System.IO.File.Copy(path3, filePath);
+        //                 CopyMergedPdf(path3, filePath);
 
 
         //                 rpt_path = filePath;
@@ -2336,7 +2350,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
 
         //                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-        //                 System.IO.File.Copy(path3, filePath);
+        //                 CopyMergedPdf(path3, filePath);
 
 
         //                 rpt_path = filePath;
@@ -2359,7 +2373,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
         //                     string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
         //                     string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-        //                     System.IO.File.Copy(path3, filePath);
+        //                     CopyMergedPdf(path3, filePath);
 
 
         //                     rpt_path = filePath;
@@ -2377,7 +2391,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
         //                     string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
         //                     string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-        //                     System.IO.File.Copy(path3, filePath);
+        //                     CopyMergedPdf(path3, filePath);
 
 
         //                     rpt_path = filePath;
@@ -2466,7 +2480,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
 
         //                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-        //                 System.IO.File.Copy(path3, filePath);
+        //                 CopyMergedPdf(path3, filePath);
 
 
         //                 rpt_path = filePath;
@@ -2510,7 +2524,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
 
         //                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-        //                 System.IO.File.Copy(path3, filePath);
+        //                 CopyMergedPdf(path3, filePath);
 
 
         //                 rpt_path = filePath;
@@ -2532,7 +2546,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
         //                     string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
         //                     string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-        //                     System.IO.File.Copy(path3, filePath);
+        //                     CopyMergedPdf(path3, filePath);
 
 
         //                     rpt_path = filePath;
@@ -2551,7 +2565,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
         //                         string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
         //                         string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-        //                         System.IO.File.Copy(path3, filePath);
+        //                         CopyMergedPdf(path3, filePath);
 
 
         //                         rpt_path = filePath;
@@ -2567,7 +2581,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
         //                         string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
         //                         string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-        //                         System.IO.File.Copy(path3, filePath);
+        //                         CopyMergedPdf(path3, filePath);
 
 
         //                         rpt_path = filePath;
@@ -2691,7 +2705,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
 
                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-                System.IO.File.Copy(path3, filePath);
+                CopyMergedPdf(path3, filePath);
 
 
                 rpt_path = filePath;
@@ -2740,7 +2754,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
 
                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-                System.IO.File.Copy(path3, filePath);
+                CopyMergedPdf(path3, filePath);
 
 
                 rpt_path = filePath;
@@ -2765,7 +2779,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
                     string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                     string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                    System.IO.File.Copy(path3, filePath);
+                    CopyMergedPdf(path3, filePath);
 
 
                     rpt_path = filePath;
@@ -2785,7 +2799,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
                     string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                     string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                    System.IO.File.Copy(path3, filePath);
+                    CopyMergedPdf(path3, filePath);
 
 
                     rpt_path = filePath;
@@ -2882,7 +2896,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
 
                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-                System.IO.File.Copy(path3, filePath);
+                CopyMergedPdf(path3, filePath);
 
 
                 rpt_path = filePath;
@@ -2930,7 +2944,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
 
                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-                System.IO.File.Copy(path3, filePath);
+                CopyMergedPdf(path3, filePath);
 
 
                 rpt_path = filePath;
@@ -2954,7 +2968,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
                     string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                     string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                    System.IO.File.Copy(path3, filePath);
+                    CopyMergedPdf(path3, filePath);
 
 
                     rpt_path = filePath;
@@ -2975,7 +2989,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
                         string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                         string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                        System.IO.File.Copy(path3, filePath);
+                        CopyMergedPdf(path3, filePath);
 
 
                         rpt_path = filePath;
@@ -2995,7 +3009,7 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
                         string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                         string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                        System.IO.File.Copy(path3, filePath);
+                        CopyMergedPdf(path3, filePath);
 
 
                         rpt_path = filePath;
@@ -3027,6 +3041,27 @@ public partial class IdikharSecure_webillustrate_ADIB : System.Web.UI.Page
 
     }
 
+
+    private void EnsurePdfFolder(string folderPath)
+    {
+        if (!string.IsNullOrEmpty(folderPath) && !Directory.Exists(folderPath))
+            Directory.CreateDirectory(folderPath);
+    }
+
+    private void CopyMergedPdf(string mergedPath, string outputPath)
+    {
+        EnsurePdfFolder(Path.GetDirectoryName(mergedPath));
+        EnsurePdfFolder(Path.GetDirectoryName(outputPath));
+
+        if (!System.IO.File.Exists(mergedPath))
+        {
+            throw new FileNotFoundException(
+                "Merged illustration PDF was not created. Check merge inputs (illustration report, Fund Facts, KFD) and write permission on IdikharSecure\\Merge. Path: " + mergedPath,
+                mergedPath);
+        }
+
+        System.IO.File.Copy(mergedPath, outputPath, true);
+    }
 
     private void SubFundGrw(object sender, SubreportProcessingEventArgs e)
     {

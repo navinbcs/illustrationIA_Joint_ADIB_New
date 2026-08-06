@@ -1,62 +1,70 @@
 using System;
-using System.Data;
-using System.Configuration;
-using System.Web;
-using System.Web.Security;
-using System.Web.UI;
-using System.Web.UI.WebControls;
-using System.Web.UI.WebControls.WebParts;
-using System.Web.UI.HtmlControls;
+using System.Collections.Generic;
 using System.IO;
 using iTextSharp.text;
 using iTextSharp.text.pdf;
 
 /// <summary>
-/// Summary description for PdfMerge
+/// Merges multiple PDF files into one destination file.
+/// PdfReaders must stay open until Document.Close() finishes (iTextSharp imports pages by reference).
 /// </summary>
-//public class PdfMerge
-//{
-//    public PdfMerge()
-//    {
-//        //
-//        // TODO: Add constructor logic here
-//        //
-//    }
-//}
-
-
 public class PdfMerge
 {
     public static void MergeFiles(string destinationFile, string[] sourceFiles)
     {
+        if (string.IsNullOrEmpty(destinationFile))
+            throw new ArgumentException("destinationFile is required.", "destinationFile");
+        if (sourceFiles == null || sourceFiles.Length == 0)
+            throw new ArgumentException("At least one source PDF is required.", "sourceFiles");
+
+        for (int i = 0; i < sourceFiles.Length; i++)
+        {
+            if (string.IsNullOrWhiteSpace(sourceFiles[i]))
+                throw new FileNotFoundException("Merge source PDF path is null or empty at index " + i + ".");
+            if (!File.Exists(sourceFiles[i]))
+                throw new FileNotFoundException("Merge source PDF not found: " + sourceFiles[i], sourceFiles[i]);
+        }
+
+        string destDir = Path.GetDirectoryName(destinationFile);
+        if (!string.IsNullOrEmpty(destDir) && !Directory.Exists(destDir))
+            Directory.CreateDirectory(destDir);
+
+        Document document = null;
+        FileStream fs = null;
+        List<PdfReader> readers = new List<PdfReader>();
+        bool mergeSucceeded = false;
+
         try
         {
-            int f = 0;
-            // we create a reader for a certain document
-            PdfReader reader = new PdfReader(sourceFiles[f]);
-            // we retrieve the total number of pages
-            int n = reader.NumberOfPages;
-            //Console.WriteLine("There are " + n + " pages in the original file.");
-            // step 1: creation of a document-object
-            Document document = new Document(reader.GetPageSizeWithRotation(1));
-            // step 2: we create a writer that listens to the document
-            PdfWriter writer = PdfWriter.GetInstance(document, new FileStream(destinationFile, FileMode.Create));
-            // step 3: we open the document
+            PdfReader firstReader = new PdfReader(sourceFiles[0]);
+            readers.Add(firstReader);
+
+            document = new Document(firstReader.GetPageSizeWithRotation(1));
+            fs = new FileStream(destinationFile, FileMode.Create, FileAccess.Write, FileShare.None);
+            PdfWriter writer = PdfWriter.GetInstance(document, fs);
             document.Open();
             PdfContentByte cb = writer.DirectContent;
-            PdfImportedPage page;
-            int rotation;
-            // step 4: we add content
-            while (f < sourceFiles.Length)
+
+            for (int f = 0; f < sourceFiles.Length; f++)
             {
-                int i = 0;
-                while (i < n)
+                PdfReader reader;
+                if (f == 0)
                 {
-                    i++;
+                    reader = firstReader;
+                }
+                else
+                {
+                    reader = new PdfReader(sourceFiles[f]);
+                    readers.Add(reader);
+                }
+
+                int n = reader.NumberOfPages;
+                for (int i = 1; i <= n; i++)
+                {
                     document.SetPageSize(reader.GetPageSizeWithRotation(i));
                     document.NewPage();
-                    page = writer.GetImportedPage(reader, i);
-                    rotation = reader.GetPageRotation(i);
+                    PdfImportedPage page = writer.GetImportedPage(reader, i);
+                    int rotation = reader.GetPageRotation(i);
                     if (rotation == 90 || rotation == 270)
                     {
                         cb.AddTemplate(page, 0, -1f, 1f, 0, 0, reader.GetPageSizeWithRotation(i).Height);
@@ -65,31 +73,71 @@ public class PdfMerge
                     {
                         cb.AddTemplate(page, 1f, 0, 0, 1f, 0, 0);
                     }
-                    //Console.WriteLine("Processed page " + i);
-                }
-                f++;
-                if (f < sourceFiles.Length)
-                {
-                    reader = new PdfReader(sourceFiles[f]);
-                    // we retrieve the total number of pages
-                    n = reader.NumberOfPages;
-                    //Console.WriteLine("There are " + n + " pages in the original file.");
                 }
             }
-            // step 5: we close the document
+
+            // Readers must still be open here — Close writes imported page streams.
             document.Close();
+            document = null;
+            mergeSucceeded = true;
         }
-        catch (Exception e)
+        catch
         {
-            string strOb = e.Message;
+            try
+            {
+                if (document != null)
+                    document.Close();
+            }
+            catch { }
+
+            try
+            {
+                if (fs != null)
+                {
+                    fs.Dispose();
+                    fs = null;
+                }
+            }
+            catch { }
+
+            try
+            {
+                if (File.Exists(destinationFile))
+                    File.Delete(destinationFile);
+            }
+            catch { }
+
+            throw;
+        }
+        finally
+        {
+            for (int r = 0; r < readers.Count; r++)
+            {
+                try
+                {
+                    readers[r].Close();
+                }
+                catch { }
+            }
+
+            if (mergeSucceeded && fs != null)
+            {
+                try { fs.Dispose(); }
+                catch { }
+            }
         }
     }
 
     public int CountPageNo(string strFileName)
     {
-        // we create a reader for a certain document
         PdfReader reader = new PdfReader(strFileName);
-        // we retrieve the total number of pages
-        return reader.NumberOfPages;
+        try
+        {
+            return reader.NumberOfPages;
+        }
+        finally
+        {
+            reader.Close();
+        }
     }
 }

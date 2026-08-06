@@ -659,9 +659,9 @@ return;
 
             DataRow dr3 = dt3.NewRow();
             dr3["BenefitsRiders"] = "Family Takaful Benefit including Terminal Illness Benefit";
-            dr3["BenefitsRidersAR"] = "منفعة تكافل العائلة متضمنة المرض المميت";
+            dr3["BenefitsRidersAR"] = "????? ????? ??????? ?????? ????? ??????";
             dr3["BasisofPayment"] = "Inclusive";
-            dr3["BasisofPaymentAR"] = "ضمنى";
+            dr3["BasisofPaymentAR"] = "????";
             dr3["CoveredAmount"] = Convert.ToDouble(Convert.ToDouble(Convert.ToString(v_sa).Replace(",", string.Empty))).ToString("#,##0");
             dr3["Term"] = Convert.ToString(v_trms);
             dt3.Rows.Add(dr3);
@@ -670,9 +670,9 @@ return;
             {
                 dr3 = dt3.NewRow();
                 dr3["BenefitsRiders"] = "Critical Illness Benefit";
-                dr3["BenefitsRidersAR"] = "منفعة المرض العضال";
+                dr3["BenefitsRidersAR"] = "????? ????? ??????";
                 dr3["BasisofPayment"] = "Prepayment";
-                dr3["BasisofPaymentAR"] = "دفع مسبق";
+                dr3["BasisofPaymentAR"] = "??? ????";
                 dr3["CoveredAmount"] = Convert.ToDouble(Convert.ToDouble(Convert.ToString(ci_amt).Replace(",", string.Empty))).ToString("#,##0");
                 dr3["Term"] = Convert.ToString(v_trms);
                 dt3.Rows.Add(dr3);
@@ -684,9 +684,9 @@ return;
 
                     dr3 = dt3.NewRow();
                     dr3["BenefitsRiders"] = "Waiver Of Contribution";
-                    dr3["BenefitsRidersAR"] = " الإعفاء من المساهمة";
+                    dr3["BenefitsRidersAR"] = " ??????? ?? ????????";
                     dr3["BasisofPayment"] = "Additional";
-                    dr3["BasisofPaymentAR"] = "إضافية";
+                    dr3["BasisofPaymentAR"] = "??????";
                     dr3["CoveredAmount"] = "Applicable";
                   dr3["Term"] = Convert.ToString(75 - Convert.ToInt32(v_age));                   
                     dt3.Rows.Add(dr3);
@@ -697,9 +697,9 @@ return;
 
                     dr3 = dt3.NewRow();
                     dr3["BenefitsRiders"] = "Waiver Of Contribution";
-                    dr3["BenefitsRidersAR"] = " الإعفاء من المساهمة";
+                    dr3["BenefitsRidersAR"] = " ??????? ?? ????????";
                     dr3["BasisofPayment"] = "Additional";
-                    dr3["BasisofPaymentAR"] = "إضافية";
+                    dr3["BasisofPaymentAR"] = "??????";
                     dr3["CoveredAmount"] = "Applicable";
                     dr3["Term"] = Convert.ToInt32(Cterm);
                     dt3.Rows.Add(dr3);
@@ -712,9 +712,9 @@ return;
                 {
                     dr3 = dt3.NewRow();
                     dr3["BenefitsRiders"] = "Permanent Total Disability Benefit";
-                    dr3["BenefitsRidersAR"] = "منفعة العجز الكلي الدائم";
+                    dr3["BenefitsRidersAR"] = "????? ????? ????? ??????";
                     dr3["BasisofPayment"] = "Prepayment";
-                    dr3["BasisofPaymentAR"] = "دفع مسبق";
+                    dr3["BasisofPaymentAR"] = "??? ????";
                     dr3["CoveredAmount"] = Convert.ToDouble(Convert.ToDouble(Convert.ToString(ptd_amt).Replace(",", string.Empty))).ToString("#,##0");
                     if (Convert.ToInt32(75 - Convert.ToInt32(v_age)) < Convert.ToInt32(v_trms))
                     {
@@ -734,9 +734,9 @@ return;
                 {
                     dr3 = dt3.NewRow();
                     dr3["BenefitsRiders"] = "Accidental Death Benefit";
-                    dr3["BenefitsRidersAR"] = "منفعة الوفاة العرضية";
+                    dr3["BenefitsRidersAR"] = "????? ?????? ???????";
                     dr3["BasisofPayment"] = "Additional";
-                    dr3["BasisofPaymentAR"] = "إضافية";
+                    dr3["BasisofPaymentAR"] = "??????";
                     dr3["CoveredAmount"] = Convert.ToDouble(Convert.ToDouble(Convert.ToString(adb_amt).Replace(",", string.Empty))).ToString("#,##0");
                     if (Convert.ToInt32(75 - Convert.ToInt32(v_age)) < Convert.ToInt32(v_trms))
                     {
@@ -757,9 +757,9 @@ return;
                 {
                     dr3 = dt3.NewRow();
                     dr3["BenefitsRiders"] = "Family Income Benefit(Monthly)";
-                    dr3["BenefitsRidersAR"] = "منفعة دخل العاائلة (شهرى)";
+                    dr3["BenefitsRidersAR"] = "????? ??? ???????? (????)";
                     dr3["BasisofPayment"] = "Additional";
-                    dr3["BasisofPaymentAR"] = "إضافية";
+                    dr3["BasisofPaymentAR"] = "??????";
                     dr3["CoveredAmount"] = Convert.ToDouble(Convert.ToDouble(Convert.ToString(fib_amt).Replace(",", string.Empty))).ToString("#,##0");
                   dr3["Term"] = Convert.ToString(Convert.ToInt32(fib_term));
                 
@@ -772,9 +772,9 @@ return;
                 {
                     dr3 = dt3.NewRow();
                     dr3["BenefitsRiders"] = "Hospital Cash Benefit(Daily)";
-                    dr3["BenefitsRidersAR"] = "منفعة الإستشفاء النقدى (يومى)";
+                    dr3["BenefitsRidersAR"] = "????? ????????? ?????? (????)";
                     dr3["BasisofPayment"] = "Additional";
-                    dr3["BasisofPaymentAR"] = "إضافية";
+                    dr3["BasisofPaymentAR"] = "??????";
                     dr3["CoveredAmount"] = Convert.ToDouble(Convert.ToDouble(Convert.ToString(hcb_amt).Replace(",", string.Empty))).ToString("#,##0");
                     if (Convert.ToInt32(70 - Convert.ToInt32(v_age)) < Convert.ToInt32(v_trms))
                     {
@@ -795,9 +795,9 @@ return;
                 {
                     dr3 = dt3.NewRow();
                     dr3["BenefitsRiders"] = "Accidental Total or Partial Permanent Disability(Accidental Dismemberment Benefit)";
-                    dr3["BenefitsRidersAR"] = "منفعة العجز الدائم الكلي أو الجزئي العرضي (منفعة فقدان الأعضاء العرضي)";
+                    dr3["BenefitsRidersAR"] = "????? ????? ?????? ????? ?? ?????? ?????? (????? ????? ??????? ??????)";
                     dr3["BasisofPayment"] = "Additional";
-                    dr3["BasisofPaymentAR"] = "إضافية";
+                    dr3["BasisofPaymentAR"] = "??????";
                     dr3["CoveredAmount"] = Convert.ToDouble(Convert.ToDouble(Convert.ToString(atpd_amt).Replace(",", string.Empty))).ToString("#,##0");
                     if (Convert.ToInt32(70 - Convert.ToInt32(v_age)) < Convert.ToInt32(v_trms))
                     {
@@ -1770,7 +1770,7 @@ return;
                         Double persentage = Convert.ToDouble(dr12[0]);
                         // v_trms = persentage * v_trms;
                         parameters[17] = new ReportParameter("CommissionsEng", " - The referral fee payable to the Bank is " + persentage * v_trms + " %of First Year Annual Contribution which is payable in year one.");
-                        parameters[18] = new ReportParameter("CommissionsAr", "رسوم الإحالة المستحقة للمصرف هي " + persentage * v_trms + "٪ من المساهمة الوحيدة و تدفع في السنة الأولى");
+                        parameters[18] = new ReportParameter("CommissionsAr", "???? ??????? ???????? ?????? ?? " + persentage * v_trms + "% ?? ???????? ??????? ? ???? ?? ????? ??????");
                     }
                     else
                     {
@@ -1779,20 +1779,20 @@ return;
                             if (v_trms < 10)
                             {
                                 //parameters[17] = new ReportParameter("CommissionsEng", " - The referral fee payable to the Bank is " + 2.34 * v_trms + " % of First Year Annual Contribution which is payable in year one.");
-                                //parameters[18] = new ReportParameter("CommissionsAr", "رسوم الإحالة المستحقة للمصرف هي " + 2.34 * v_trms + "٪ من المساهمة الوحيدة و تدفع في السنة الأولى");
+                                //parameters[18] = new ReportParameter("CommissionsAr", "???? ??????? ???????? ?????? ?? " + 2.34 * v_trms + "% ?? ???????? ??????? ? ???? ?? ????? ??????");
                                 // salman 1 june 2023
                                 parameters[17] = new ReportParameter("CommissionsEng", " - The referral fee payable to the Bank is " + 2.25 * v_trms + " % of First Year Annual Contribution which is payable in year one.");
-                                parameters[18] = new ReportParameter("CommissionsAr", "رسوم الإحالة المستحقة للمصرف هي " + 2.25 * v_trms + "٪ من المساهمة الوحيدة و تدفع في السنة الأولى");
+                                parameters[18] = new ReportParameter("CommissionsAr", "???? ??????? ???????? ?????? ?? " + 2.25 * v_trms + "% ?? ???????? ??????? ? ???? ?? ????? ??????");
 
                             }
 
                             else
                             {
                                 //parameters[17] = new ReportParameter("CommissionsEng", " -  The referral fee payable to the Bank is " + 2.52 * v_trms + "% of First Year Annual Contribution which is payable in year one.");
-                                //parameters[18] = new ReportParameter("CommissionsAr", "رسوم الإحالة المستحقة للمصرف هي " + 2.52 * v_trms + "٪ من المساهمة الوحيدة و تدفع في السنة الأولى");
+                                //parameters[18] = new ReportParameter("CommissionsAr", "???? ??????? ???????? ?????? ?? " + 2.52 * v_trms + "% ?? ???????? ??????? ? ???? ?? ????? ??????");
                                 // salman 1 june 2023
                                 parameters[17] = new ReportParameter("CommissionsEng", " -  The referral fee payable to the Bank is " + 2.25 * v_trms + "% of First Year Annual Contribution which is payable in year one.");
-                                parameters[18] = new ReportParameter("CommissionsAr", "رسوم الإحالة المستحقة للمصرف هي " + 2.25 * v_trms + "٪ من المساهمة الوحيدة و تدفع في السنة الأولى");
+                                parameters[18] = new ReportParameter("CommissionsAr", "???? ??????? ???????? ?????? ?? " + 2.25 * v_trms + "% ?? ???????? ??????? ? ???? ?? ????? ??????");
                             }
 
 
@@ -1801,16 +1801,16 @@ return;
                         {
                             //old 22 august 2023 by salman 
                             //parameters[17] = new ReportParameter("CommissionsEng", " - The referral fee payable to the Bank is " + 2 * v_trms + " %of First Year Annual Contribution which is payable in year one.");
-                            //parameters[18] = new ReportParameter("CommissionsAr", "رسوم الإحالة المستحقة للمصرف هي " + 2 * v_trms + "٪ من المساهمة الوحيدة و تدفع في السنة الأولى");
+                            //parameters[18] = new ReportParameter("CommissionsAr", "???? ??????? ???????? ?????? ?? " + 2 * v_trms + "% ?? ???????? ??????? ? ???? ?? ????? ??????");
                             // 23 august 2023 by salman 
                             parameters[17] = new ReportParameter("CommissionsEng", " - The referral fee payable to the Bank is " + 1.8 * v_trms + " %of First Year Annual Contribution which is payable in year one.");
-                            parameters[18] = new ReportParameter("CommissionsAr", "رسوم الإحالة المستحقة للمصرف هي " + 1.8 * v_trms + "٪ من المساهمة الوحيدة و تدفع في السنة الأولى");
+                            parameters[18] = new ReportParameter("CommissionsAr", "???? ??????? ???????? ?????? ?? " + 1.8 * v_trms + "% ?? ???????? ??????? ? ???? ?? ????? ??????");
                         }
                         else
                         {
 
                             parameters[17] = new ReportParameter("CommissionsEng", " - The total maximum Commission payable to the distributor is " + v_trms * 4.5 + " % of First Year Annual Contribution out of which " + v_trms * 4.5 * 0.5 + " % is payable in year one and the remaining " + v_trms * 4.5 * 0.5 + " % is paid over the Contribution Payment Term.");
-                            parameters[18] = new ReportParameter("CommissionsAr", "الحد الأقصى للعمولة المستحقة للموزع هو " + v_trms * 4.5 + "٪ من مساهمة السنة الأولى السنوية منها " + v_trms * 4.5 * 0.5 + "٪  تدفع في السنة الأولى وباقي" + v_trms * 4.5 * 0.5 + "٪  تدفع على مدى فترة سداد الاشتراكات.");
+                            parameters[18] = new ReportParameter("CommissionsAr", "???? ?????? ??????? ???????? ?????? ?? " + v_trms * 4.5 + "% ?? ?????? ????? ?????? ??????? ???? " + v_trms * 4.5 * 0.5 + "%  ???? ?? ????? ?????? ?????" + v_trms * 4.5 * 0.5 + "%  ???? ??? ??? ???? ???? ??????????.");
                         }
                     }
                 }
@@ -1824,13 +1824,13 @@ return;
                 if ((Session["disb_uid"].ToString().ToUpper() == "EIB") || (Session["disb_uid"].ToString().ToUpper() == "EIBREF") || (Session["disb_uid"].ToString().ToUpper() == "ENBD") || (Session["disb_uid"].ToString().ToUpper() == "ENBDREF"))
                 {
                     parameters[19] = new ReportParameter("BankResp", "<b>Bank Responsibility: </b> The Bank refers its Eligible Customers who want to apply for a Takaful Product to Salama to offer and sell its Takaful Products and Takaful related services to such customers.");
-                    parameters[20] = new ReportParameter("BankRespAr", "<b>مسؤولية البنك:</b> يحيل البنك عملائه المؤهلين الذين يرغبون في التقدم بطلب للحصول على منتج تكافل إلى شركة سلامة لعرض وبيع منتجات التكافل والخدمات المتعلقة بالتكافل لهؤلاء العملاء.");
+                    parameters[20] = new ReportParameter("BankRespAr", "<b>??????? ?????:</b> ???? ????? ?????? ???????? ????? ?????? ?? ?????? ???? ?????? ??? ???? ????? ??? ???? ????? ???? ???? ?????? ??????? ???????? ???????? ???????? ?????? ???????.");
                 }
 
                 else
                 {
                     parameters[19] = new ReportParameter("BankResp", "<b>Distributor Responsibility: </b> The Distributor shall act as marketing channel for SALAMA and refer its Customers who want to apply for the Takaful Product and submit all such reports, statements, information or documents of its Customer as may reasonably be required by the provisions to SALAMA.");
-                    parameters[20] = new ReportParameter("BankRespAr", "<b>مسؤولية الموزع:</b> يجب أن يعمل الموزع كقناة تسويقية لشركة سلامة ويحيل عملائه الذين يرغبون في التقدم بطلب للحصول على منتج التكافل وتقديم جميع التقارير أو البيانات أو المعلومات أو المستندات لزبائنهم التي قد تكون مطلوبة بشكل معقول بموجب الأحكام إلى شركة سلامة.");
+                    parameters[20] = new ReportParameter("BankRespAr", "<b>??????? ??????:</b> ??? ?? ???? ?????? ????? ??????? ????? ????? ????? ?????? ????? ?????? ?? ?????? ???? ?????? ??? ???? ??????? ?????? ???? ???????? ?? ???????? ?? ????????? ?? ????????? ???????? ???? ?? ???? ?????? ???? ????? ????? ??????? ??? ???? ?????.");
 
                 }
 
@@ -2021,6 +2021,8 @@ return;
 
             string random = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
             string path3 = Server.MapPath("~/IdikharSecure/Merge/" + @"\" + random + ".pdf");
+            EnsurePdfFolder(Path.GetDirectoryName(path3));
+            EnsurePdfFolder(Server.MapPath("~/IdikharSecure/Output"));
             string country_Res = Session["Resident"].ToString().ToUpper();
 
 
@@ -2115,7 +2117,7 @@ return;
 
                         string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-                        System.IO.File.Copy(path3, filePath);
+                        CopyMergedPdf(path3, filePath);
 
 
                         rpt_path = filePath;
@@ -2160,7 +2162,7 @@ return;
 
                         string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-                        System.IO.File.Copy(path3, filePath);
+                        CopyMergedPdf(path3, filePath);
 
 
                         rpt_path = filePath;
@@ -2183,7 +2185,7 @@ return;
                             string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                             string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                            System.IO.File.Copy(path3, filePath);
+                            CopyMergedPdf(path3, filePath);
 
 
                             rpt_path = filePath;
@@ -2201,7 +2203,7 @@ return;
                             string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                             string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                            System.IO.File.Copy(path3, filePath);
+                            CopyMergedPdf(path3, filePath);
 
 
                             rpt_path = filePath;
@@ -2290,7 +2292,7 @@ return;
 
                         string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-                        System.IO.File.Copy(path3, filePath);
+                        CopyMergedPdf(path3, filePath);
 
 
                         rpt_path = filePath;
@@ -2334,7 +2336,7 @@ return;
 
                         string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-                        System.IO.File.Copy(path3, filePath);
+                        CopyMergedPdf(path3, filePath);
 
 
                         rpt_path = filePath;
@@ -2356,7 +2358,7 @@ return;
                             string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                             string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                            System.IO.File.Copy(path3, filePath);
+                            CopyMergedPdf(path3, filePath);
 
 
                             rpt_path = filePath;
@@ -2375,7 +2377,7 @@ return;
                                 string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                                System.IO.File.Copy(path3, filePath);
+                                CopyMergedPdf(path3, filePath);
 
 
                                 rpt_path = filePath;
@@ -2391,7 +2393,7 @@ return;
                                 string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                                System.IO.File.Copy(path3, filePath);
+                                CopyMergedPdf(path3, filePath);
 
 
                                 rpt_path = filePath;
@@ -2527,7 +2529,7 @@ return;
 
                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-                System.IO.File.Copy(path3, filePath);
+                CopyMergedPdf(path3, filePath);
 
 
                 rpt_path = filePath;
@@ -2588,7 +2590,7 @@ return;
 
                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-                System.IO.File.Copy(path3, filePath);
+                CopyMergedPdf(path3, filePath);
 
 
                 rpt_path = filePath;
@@ -2619,7 +2621,7 @@ return;
                     string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                     string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                    System.IO.File.Copy(path3, filePath);
+                    CopyMergedPdf(path3, filePath);
 
 
                     rpt_path = filePath;
@@ -2645,7 +2647,7 @@ return;
                     string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                     string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                    System.IO.File.Copy(path3, filePath);
+                    CopyMergedPdf(path3, filePath);
 
 
                     rpt_path = filePath;
@@ -2766,7 +2768,7 @@ return;
 
                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-                System.IO.File.Copy(path3, filePath);
+                CopyMergedPdf(path3, filePath);
 
 
                 rpt_path = filePath;
@@ -2826,7 +2828,7 @@ return;
 
                 string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomFname + ".pdf");
 
-                System.IO.File.Copy(path3, filePath);
+                CopyMergedPdf(path3, filePath);
 
 
                 rpt_path = filePath;
@@ -2856,7 +2858,7 @@ return;
                     string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                     string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                    System.IO.File.Copy(path3, filePath);
+                    CopyMergedPdf(path3, filePath);
 
 
                     rpt_path = filePath;
@@ -2883,7 +2885,7 @@ return;
                         string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                         string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                        System.IO.File.Copy(path3, filePath);
+                        CopyMergedPdf(path3, filePath);
 
 
                         rpt_path = filePath;
@@ -2908,7 +2910,7 @@ return;
                         string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                         string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
 
-                        System.IO.File.Copy(path3, filePath);
+                        CopyMergedPdf(path3, filePath);
 
 
                         rpt_path = filePath;
@@ -2937,6 +2939,27 @@ return;
 
         }
 
+
+    private void EnsurePdfFolder(string folderPath)
+    {
+        if (!string.IsNullOrEmpty(folderPath) && !Directory.Exists(folderPath))
+            Directory.CreateDirectory(folderPath);
+    }
+
+    private void CopyMergedPdf(string mergedPath, string outputPath)
+    {
+        EnsurePdfFolder(Path.GetDirectoryName(mergedPath));
+        EnsurePdfFolder(Path.GetDirectoryName(outputPath));
+
+        if (!File.Exists(mergedPath))
+        {
+            throw new FileNotFoundException(
+                "Merged illustration PDF was not created. Check merge inputs (illustration report, Fund Facts, KFD) and write permission on IdikharSecure\\Merge. Path: " + mergedPath,
+                mergedPath);
+        }
+
+        File.Copy(mergedPath, outputPath, true);
+    }
 
     private void SubFundGrw(object sender, SubreportProcessingEventArgs e)
     {
