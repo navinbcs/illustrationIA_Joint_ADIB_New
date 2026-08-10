@@ -5191,7 +5191,7 @@
                       </TablixCells>
                     </TablixRow>
                     <TablixRow>
-                      <Height>0.45cm</Height>
+                      <Height>0.85cm</Height>
                       <TablixCells>
                         <TablixCell>
                           <CellContents>
@@ -6097,7 +6097,7 @@
                       </TablixCells>
                     </TablixRow>
                     <TablixRow>
-                      <Height>0.45cm</Height>
+                      <Height>0.85cm</Height>
                       <TablixCells>
                         <TablixCell>
                           <CellContents>
@@ -7003,7 +7003,7 @@
                       </TablixCells>
                     </TablixRow>
                     <TablixRow>
-                      <Height>0.45cm</Height>
+                      <Height>0.85cm</Height>
                       <TablixCells>
                         <TablixCell>
                           <CellContents>
@@ -7251,6 +7251,45 @@
                   <VerticalAlign>Top</VerticalAlign>
                   <PaddingLeft>2pt</PaddingLeft>
                   <PaddingRight>2pt</PaddingRight>
+                  <PaddingBottom>2pt</PaddingBottom>
+                </Style>
+              </Textbox>
+              <Textbox Name="EncashmentNotePage5">
+                <CanGrow>true</CanGrow>
+                <KeepTogether>true</KeepTogether>
+                <Paragraphs>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value>=Parameters!EncashmentNote.Value</Value>
+                        <Style>
+                          <FontFamily>calibri</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <Color>Black</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Left</TextAlign>
+                    </Style>
+                  </Paragraph>
+                </Paragraphs>
+                <rd:DefaultName>EncashmentNotePage5</rd:DefaultName>
+                <Top>17.52cm</Top>
+                <Left>0.24581cm</Left>
+                <Height>0.7cm</Height>
+                <Width>19.02114cm</Width>
+                <ZIndex>2</ZIndex>
+                <Visibility>
+                  <Hidden>=Len(Parameters!EncashmentNote.Value) = 0</Hidden>
+                </Visibility>
+                <Style>
+                  <Border>
+                    <Style>None</Style>
+                  </Border>
+                  <VerticalAlign>Middle</VerticalAlign>
+                  <PaddingLeft>2pt</PaddingLeft>
+                  <PaddingTop>2pt</PaddingTop>
                   <PaddingBottom>2pt</PaddingBottom>
                 </Style>
               </Textbox>
@@ -10868,6 +10907,47 @@
                   <PaddingLeft>2pt</PaddingLeft>
                   <PaddingRight>2pt</PaddingRight>
                   <PaddingBottom>2pt</PaddingBottom>
+                </Style>
+              </Textbox>
+              <Textbox Name="EncashmentNotePage6Ar">
+                <CanGrow>true</CanGrow>
+                <KeepTogether>true</KeepTogether>
+                <Paragraphs>
+                  <Paragraph>
+                    <TextRuns>
+                      <TextRun>
+                        <Value>=Parameters!EncashmentNoteAr.Value</Value>
+                        <Style>
+                          <FontFamily>arial</FontFamily>
+                          <FontSize>8pt</FontSize>
+                          <Color>Black</Color>
+                        </Style>
+                      </TextRun>
+                    </TextRuns>
+                    <Style>
+                      <TextAlign>Right</TextAlign>
+                    </Style>
+                  </Paragraph>
+                </Paragraphs>
+                <rd:DefaultName>EncashmentNotePage6Ar</rd:DefaultName>
+                <Top>18.58cm</Top>
+                <Left>0.46311cm</Left>
+                <Height>0.7cm</Height>
+                <Width>18.5043cm</Width>
+                <ZIndex>3</ZIndex>
+                <Visibility>
+                  <Hidden>=Len(Parameters!EncashmentNoteAr.Value) = 0</Hidden>
+                </Visibility>
+                <Style>
+                  <Border>
+                    <Style>None</Style>
+                  </Border>
+                  <VerticalAlign>Middle</VerticalAlign>
+                  <PaddingLeft>2pt</PaddingLeft>
+                  <PaddingRight>2pt</PaddingRight>
+                  <PaddingTop>2pt</PaddingTop>
+                  <PaddingBottom>2pt</PaddingBottom>
+                  <Direction>RTL</Direction>
                 </Style>
               </Textbox>
               <Rectangle Name="Rectangle23">
@@ -18898,6 +18978,48 @@
                         </TablixCell>
                       </TablixCells>
                     </TablixRow>
+                    <TablixRow>
+                      <Height>0.85cm</Height>
+                      <TablixCells>
+                        <TablixCell>
+                          <CellContents>
+                            <Textbox Name="EncashmentNote4">
+                              <CanGrow>true</CanGrow>
+                              <KeepTogether>true</KeepTogether>
+                              <Paragraphs>
+                                <Paragraph>
+                                  <TextRuns>
+                                    <TextRun>
+                                      <Value>=Parameters!EncashmentNote.Value</Value>
+                                      <Style>
+                                        <FontFamily>calibri</FontFamily>
+                                        <FontSize>8pt</FontSize>
+                                      </Style>
+                                    </TextRun>
+                                  </TextRuns>
+                                  <Style>
+                                    <TextAlign>Left</TextAlign>
+                                  </Style>
+                                </Paragraph>
+                              </Paragraphs>
+                              <rd:DefaultName>EncashmentNote4</rd:DefaultName>
+                              <Style>
+                                <Border>
+                                  <Style>None</Style>
+                                </Border>
+                                <PaddingLeft>2pt</PaddingLeft>
+                                <PaddingTop>2pt</PaddingTop>
+                                <PaddingBottom>2pt</PaddingBottom>
+                              </Style>
+                            </Textbox>
+                            <ColSpan>4</ColSpan>
+                          </CellContents>
+                        </TablixCell>
+                        <TablixCell />
+                        <TablixCell />
+                        <TablixCell />
+                      </TablixCells>
+                    </TablixRow>
                   </TablixRows>
                 </TablixBody>
                 <TablixColumnHierarchy>
@@ -18912,6 +19034,11 @@
                   <TablixMembers>
                     <TablixMember>
                       <Group Name="Details19" />
+                    </TablixMember>
+                    <TablixMember>
+                      <Visibility>
+                        <Hidden>=Len(Parameters!EncashmentNote.Value) = 0</Hidden>
+                      </Visibility>
                     </TablixMember>
                   </TablixMembers>
                 </TablixRowHierarchy>
@@ -18950,6 +19077,7 @@
                   <Color>Red</Color>
                 </Style>
               </Tablix>
+
             </ReportItems>
             <PageBreak>
               <BreakLocation>Start</BreakLocation>
@@ -19722,6 +19850,7 @@
                   </RightBorder>
                 </Style>
               </Tablix>
+
             </ReportItems>
             <PageBreak>
               <BreakLocation>Start</BreakLocation>
@@ -24746,6 +24875,12 @@
       <Prompt>ReportParameter1</Prompt>
     </ReportParameter>
     <ReportParameter Name="EncashmentNote">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="EncashmentNoteAr">
       <DataType>String</DataType>
       <Nullable>true</Nullable>
       <AllowBlank>true</AllowBlank>
