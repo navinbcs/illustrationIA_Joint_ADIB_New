@@ -2478,14 +2478,7 @@ return;
                         inputFiles[0] = rpt_path2;
                         inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
                      
-                        if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                        }
-                        else
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                        }
+                        inputFiles[2] = IdikharPlusSecureKfdPath();
                         inputFiles[3] = Convert.ToString(Session["travel_Res_path"]);
                         inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/FINANCE.pdf");
                         inputFiles[5] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
@@ -2501,14 +2494,7 @@ return;
 
                         inputFiles[0] = rpt_path2;
                         inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                        if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                        }
-                        else
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                        }
+                        inputFiles[2] = IdikharPlusSecureKfdPath();
                         inputFiles[3] = Server.MapPath("~/IdikharSecure/Reports/FINANCE.pdf");
                         inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
                         inputFiles[5] = Server.MapPath("~/IdikharSecure/Reports/KYC.pdf");
@@ -2534,14 +2520,7 @@ return;
 
                         inputFiles[0] = rpt_path2;
                         inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                        if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                        }
-                        else
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                        }
+                        inputFiles[2] = IdikharPlusSecureKfdPath();
                         inputFiles[3] = Convert.ToString(Session["travel_Res_path"]);
                         inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/FINANCE.pdf");
                         inputFiles[5] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
@@ -2557,14 +2536,7 @@ return;
 
                         inputFiles[0] = rpt_path2;
                         inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                        if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                        }
-                        else
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                        }
+                        inputFiles[2] = IdikharPlusSecureKfdPath();
                         inputFiles[3] = Server.MapPath("~/IdikharSecure/Reports/FINANCE.pdf");
                         inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
                         inputFiles[5] = Server.MapPath("~/IdikharSecure/Reports/KYC.pdf");
@@ -2597,14 +2569,7 @@ return;
 
                     inputFiles[0] = rpt_path2;
                     inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                    if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                    {
-                        inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                    }
-                    else
-                    {
-                        inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                    }
+                    inputFiles[2] = IdikharPlusSecureKfdPath();
                     inputFiles[3] = Server.MapPath("~/IdikharSecure/Reports/FINANCE.pdf");
                     inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
                     inputFiles[5] = Convert.ToString(Session["travel_Res_path"]);
@@ -2620,14 +2585,7 @@ return;
 
                     inputFiles[0] = rpt_path2;
                     inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                    if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                    {
-                        inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                    }
-                    else
-                    {
-                        inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                    }
+                    inputFiles[2] = IdikharPlusSecureKfdPath();
                     inputFiles[3] = Server.MapPath("~/IdikharSecure/Reports/FINANCE.pdf");
                     inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
                     inputFiles[5] = Server.MapPath("~/IdikharSecure/Reports/Legal.pdf");
@@ -2654,14 +2612,7 @@ return;
 
                     inputFiles[0] = rpt_path2;
                     inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                    if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                    {
-                        inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                    }
-                    else
-                    {
-                        inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                    }
+                    inputFiles[2] = IdikharPlusSecureKfdPath();
                     inputFiles[3] = Convert.ToString(Session["travel_Res_path"]); 
                     inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/Legal.pdf");
                     inputFiles[5] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
@@ -2681,14 +2632,7 @@ return;
 
                     inputFiles[0] = rpt_path2;
                     inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                    if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                    {
-                        inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                    }
-                    else
-                    {
-                        inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                    }
+                    inputFiles[2] = IdikharPlusSecureKfdPath();
                     inputFiles[3] = Server.MapPath("~/IdikharSecure/Reports/Legal.pdf");
                     inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
 
@@ -2719,14 +2663,7 @@ return;
 
                         inputFiles[0] = rpt_path2;
                         inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                        if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                        }
-                        else
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                        }
+                        inputFiles[2] = IdikharPlusSecureKfdPath();
                         inputFiles[3] = Convert.ToString(Session["travel_Res_path"]);
                         inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/FINANCE.pdf");
                         inputFiles[5] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
@@ -2741,14 +2678,7 @@ return;
 
                         inputFiles[0] = rpt_path2;
                         inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                        if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                        }
-                        else
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                        } 
+                        inputFiles[2] = IdikharPlusSecureKfdPath();
                         inputFiles[3] = Server.MapPath("~/IdikharSecure/Reports/FINANCE.pdf");
                         inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
                         inputFiles[5] = Server.MapPath("~/IdikharSecure/Reports/KYC.pdf");
@@ -2773,14 +2703,7 @@ return;
 
                         inputFiles[0] = rpt_path2;
                         inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                        if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                        }
-                        else
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                        }
+                        inputFiles[2] = IdikharPlusSecureKfdPath();
                         inputFiles[3] = Convert.ToString(Session["travel_Res_path"]);
                         inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/FINANCE.pdf");
                         inputFiles[5] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
@@ -2797,14 +2720,7 @@ return;
                         inputFiles[0] = rpt_path2;
 
                         inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                        if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                        }
-                        else
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                        } 
+                        inputFiles[2] = IdikharPlusSecureKfdPath();
                         inputFiles[3] = Server.MapPath("~/IdikharSecure/Reports/FINANCE.pdf");
                         inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
                         inputFiles[5] = Server.MapPath("~/IdikharSecure/Reports/KYC.pdf");
@@ -2837,14 +2753,7 @@ return;
 
                     inputFiles[0] = rpt_path2;
                     inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                    if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                    {
-                        inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                    }
-                    else
-                    {
-                        inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                    }
+                    inputFiles[2] = IdikharPlusSecureKfdPath();
                     inputFiles[3] = Server.MapPath("~/IdikharSecure/Reports/FINANCE.pdf");
                     inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
                     inputFiles[5] = Convert.ToString(Session["travel_Res_path"]);
@@ -2859,7 +2768,7 @@ return;
 
                     inputFiles[0] = rpt_path2;
                     inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                    inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");   
+                    inputFiles[2] = IdikharPlusSecureKfdPath();
                     inputFiles[3] = Server.MapPath("~/IdikharSecure/Reports/FINANCE.pdf");
                     inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
 
@@ -2886,14 +2795,7 @@ return;
 
                     inputFiles[0] = rpt_path2;
                     inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                    if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                    {
-                        inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                    }
-                    else
-                    {
-                        inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                    }
+                    inputFiles[2] = IdikharPlusSecureKfdPath();
                     inputFiles[3] = Convert.ToString(Session["travel_Res_path"]);
                     inputFiles[4] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
 
@@ -2915,14 +2817,7 @@ return;
 
                         inputFiles[0] = rpt_path2;
                         inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                        if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                        }
-                        else
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                        }
+                        inputFiles[2] = IdikharPlusSecureKfdPath();
                         inputFiles[3] = Server.MapPath("~/IdikharSecure/Reports/TRAVEL.pdf");
                         PdfMerge.MergeFiles(path3, inputFiles);
                         string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
@@ -2941,14 +2836,7 @@ return;
                         string[] inputFiles = new String[3];
                         inputFiles[0] = rpt_path2;
                         inputFiles[1] = Server.MapPath(@"~\App_Data\Fund\SecureFacts202106.pdf");
-                        if ((Session["disb_uid"].ToString().ToUpper() == "MASHREQ") || (Session["disb_uid"].ToString().ToUpper() == "MASHREQREF") || (Session["disb_uid"].ToString().ToUpper() == "FAB"))
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
-                        }
-                        else
-                        {
-                            inputFiles[2] = Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
-                        }          
+                        inputFiles[2] = IdikharPlusSecureKfdPath();
                         PdfMerge.MergeFiles(path3, inputFiles);
                         string randomName = DateTime.Now.Year.ToString() + DateTime.Now.Month.ToString() + DateTime.Now.Day.ToString() + DateTime.Now.Hour.ToString() + DateTime.Now.Minute.ToString() + DateTime.Now.Second.ToString();
                         string filePath = Server.MapPath("~/IdikharSecure/Output/" + @"\" + randomName + ".pdf");       // path3 + @"\" + randomName + ".pdf";
@@ -3594,4 +3482,14 @@ return;
 
     }
     
+
+    private string IdikharPlusSecureKfdPath()
+    {
+        string distributor = Session["disb_uid"] == null ? "" : Session["disb_uid"].ToString().ToUpper();
+        if (distributor == "FAB")
+            return Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_FAB.pdf");
+        if (distributor == "MASHREQ" || distributor == "MASHREQREF")
+            return Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_MASHREQ.pdf");
+        return Server.MapPath(@"~\App_Data\KFD\KFD_IDIKHARPLUSSECURE_BASIC.pdf");
+    }
 }
